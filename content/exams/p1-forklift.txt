@@ -1,0 +1,40 @@
+@10|特別教育/Special education|技能講習/Skills course|資格はいらない/No qualification needed
+最大荷重0.9 tのフォークリフトを運転します。必要なのは？/You will drive a forklift rated at 0.9 t. What do you need?|1 t未満は特別教育を受けます。/Below 1 t requires special education.
+最大荷重2.5 tのフォークリフトで軽い箱を運びます。必要なのは？/You will carry a light box with a forklift rated at 2.5 t. What do you need?|荷の重さではなく、車両の最大荷重で決まります。/The truck’s rating matters, not the load’s weight.
+手で動かすハンドリフトを使います。法律上の資格は？/You will use a manual pallet truck. What legal qualification applies?|資格がなくても、使い方と安全の説明を受けます。/You still need instruction on safe use.
+@10|フォークを地面に降ろす/Lower the forks to the ground|駐車ブレーキを掛ける/Apply the parking brake|輪止めをする/Place wheel chocks
+荷を降ろして指定場所に止まりました。教本の駐車手順の1番目は？/You have stopped in the parking area. What is step 1 in the textbook?|フォークを上げたまま離れません。/Never leave with the forks raised.
+フォークを地面に降ろしました。教本の駐車手順の次は？/The forks are on the ground. What is next in the textbook’s parking steps?|車両が動かないようにします。/This keeps the truck from moving.
+エンジンを止めてキーを抜きました。教本の駐車手順の最後は？/The engine is off and the key is out. What is the last step in the textbook?|車輪の前後が動かないようにします。/This blocks the wheels.
+@10|荷の前で一度止まる/Stop in front of the load|マストを垂直にする/Set the mast vertical|少し上げて安定を確認する/Lift slightly and check stability
+パレットに近づきました。フォークを差し込む前にまず何をしますか。/You approach a pallet. What do you do before inserting the forks?|位置と荷の状態を確認します。/Check your position and the load.
+パレットの前で止まりましたが、フォークが斜めです。何をしますか。/You have stopped but the forks are tilted. What do you do?|フォークを水平にして差し込みます。/The forks must enter level.
+フォークを奥まで入れました。高く上げる前に何をしますか。/The forks are fully in. What do you do before lifting high?|5～10 cm上げて傾きを見ます。/Lift 5–10 cm and look for tilting.
+@10|後進で進む/Travel in reverse|荷を小さく分ける/Split the load|荷を低くする/Lower the load
+荷が高く前が見えません。後ろに人はなく、道も安全です。どうしますか。/The load blocks your view. Nobody is behind and the route is clear. What do you do?|後ろを見ながらゆっくり進みます。/Look behind you and go slowly.
+荷が重すぎて最大荷重を超えています。どうしますか。/The load exceeds the rated capacity. What do you do?|最大荷重を絶対に超えません。/Never exceed the rating.
+荷を1 m上げたまま走ろうとしています。どうしますか。/You are about to travel with the load raised 1 m. What do you do?|高いままでは倒れやすくなります。/A raised load makes the truck tip easily.
+@10|速度を落とす/Slow down|一時停止する/Stop briefly|警音器を鳴らす/Sound the horn
+床が濡れている所を走ります。どうしますか。/You must drive over a wet floor. What do you do?|滑りやすく、止まるまで長く走ります。/It is slippery and stopping takes longer.
+見通しの悪い交差点の「止まれ」の線に来ました。どうしますか。/You reach a stop line at a blind crossing. What do you do?|完全に止まって左右を確認します。/Stop fully and check both ways.
+止まって確認した後、死角の人に車両がいることを知らせます。どうしますか。/After stopping, you warn people in the blind spot of your truck. How?|音で知らせてからゆっくり進みます。/Warn with sound, then go slowly.
+@10|運転をやめて報告する/Stop using it and report|充電する/Charge it|フォークの間隔を直す/Adjust the fork spacing
+点検で油が漏れています。どうしますか。/You find an oil leak during inspection. What do you do?|故障した車両は使いません。/Do not use a faulty truck.
+電動の車両の電池の残りが少ないです。どうしますか。/An electric truck’s battery is low. What do you do?|換気のよい決められた場所で行います。/Do it in the assigned, ventilated area.
+パレットに対してフォークが狭すぎます。どうしますか。/The forks are too close together for the pallet. What do you do?|左右のバランスがよくなるように広げます。/Widen them for good left-right balance.
+@11|つり下げ専用の器具を使う/Use a lifting attachment|クランプを使う/Use a clamp|パレットに載せて運ぶ/Carry it on a pallet
+フレコンのベルトをつる必要があります。どうしますか。/You must hang a bulk bag by its loops. What do you do?|フォークの角でベルトが切れるのを防ぎます。/This prevents fork edges cutting the loops.
+大きいロール紙を横からつかんで運びます。どうしますか。/You must grip a large paper roll from the side. What do you do?|中心を適切な力ではさみます。/Grip the centre with suitable pressure.
+ばらの箱20個を一度に運びます。どうしますか。/You must move 20 loose boxes at once. What do you do?|フォークに直接載せません。/Never place them directly on the forks.
+@11|人を離してから作業する/Move people away first|別の置き場所を決める/Choose another place|荷を積み直す/Restack the load
+棚から荷を降ろすとき、すぐ下に人がいます。どうしますか。/Someone is right below as you lower a load from the rack. What do you do?|落下すると大きな事故になります。/A fall could cause a serious accident.
+降ろす予定の場所の床にひびがあり、沈んでいます。どうしますか。/The floor where you will set the load is cracked and sinking. What do you do?|床の状態も報告します。/Report the floor condition as well.
+パレットの上の箱が片方に寄っています。どうしますか。/The boxes on the pallet lean to one side. What do you do?|重さを中央に集めます。/Bring the weight to the centre.
+@10|乗せずに断る/Refuse to carry them|使わずに足場を用意する/Get a proper platform instead|歩いて離れるまで待つ/Wait until they walk clear
+同僚がフォークリフトに一緒に乗りたいと言っています。どうしますか。/A colleague wants to ride on your forklift. What do you do?|運転席以外に人を乗せません。/Nobody may ride outside the operator’s seat.
+高い電球を替えるため、フォークに乗りたいと頼まれました。どうしますか。/Someone asks to stand on the forks to change a light. What do you do?|フォークは人を上げる道具ではありません。/Forks are not for lifting people.
+歩行者が車両の後ろを横切っています。後進したいときは？/A pedestrian is crossing behind you and you need to reverse. What do you do?|車両の後ろは大きく振れます。/The rear of the truck swings widely.
+@10|坂の上に荷を向けて走る/Keep the load facing uphill|フォークを坂の下に向けて走る/Point the forks downhill|坂の上で曲がらない/Do not turn on the slope
+カウンター式で荷を積んで坂を走ります。安全な向きは？/You drive a loaded counterbalance truck on a slope. Which way is safe?|荷が坂の下を向くと落ちやすくなります。/A load facing downhill can slide off.
+カウンター式で荷を積まずに坂を走ります。安全な向きは？/You drive an empty counterbalance truck on a slope. Which way is safe?|荷がないときは重い車体を坂の上に向けます。/When empty, keep the heavy body uphill.
+坂の途中で向きを変えたいです。正しい判断は？/You want to change direction halfway up a slope. What is right?|横に倒れる危険があります。/The truck could tip sideways.

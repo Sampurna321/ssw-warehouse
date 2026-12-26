@@ -1,0 +1,40 @@
+@4|入庫指図票/Receiving instruction|出庫指図書/Release order|入庫通知書/Receipt notice
+今日どの貨物が何箱届くか、作業前に確認する書類は？/Which document tells you what will arrive today and how many boxes?|入庫の準備に使います。/Use it to prepare for receiving.
+貨物を倉庫から出すように指示する書類は？/Which document instructs you to release goods from the warehouse?|指示がない貨物を出してはいけません。/Never release goods without this instruction.
+貨物を受け取ったことを寄託者に知らせる書類は？/Which document tells the depositor that goods have been received?|入庫が終わった後に送ります。/Send it after receiving is complete.
+@4|ピッキングリスト/Picking list|送り状/Waybill|納品書/Delivery note
+棚の場所と集める数が書かれた紙は？/Which paper shows shelf locations and quantities to collect?|棚から商品を集めるときに使います。/Use it while collecting goods from shelves.
+箱に貼り、届け先の住所を運送会社に示す物は？/What goes on the box to show the carrier the delivery address?|届け先、送り主、個数などを書きます。/It shows the recipient, sender and number of items.
+届けた商品の名前と数を受取人に示す書類は？/Which document shows the recipient the items and quantities delivered?|受取人は現物とこの書類を比べます。/The recipient compares it with the goods.
+@4|JANコード/JAN code|QRコード/QR code|RFID/RFID
+太さの違う縦の線で商品を表す、店でも使うコードは？/Which code uses vertical lines and is also used in shops?|商品を識別する一次元のバーコードです。/It is a one-dimensional barcode that identifies products.
+小さい四角の模様で多くの情報を入れられるコードは？/Which code stores a lot of data in a pattern of small squares?|縦と横の二方向に情報があります。/It holds data in two directions.
+箱を開けず、電波で多くのタグをまとめて読む技術は？/Which technology reads many tags by radio without opening boxes?|見えない位置のタグも読めることがあります。/It can often read tags that are out of sight.
+@5|入庫検品/Receiving inspection|倉入れ/Putaway|さし札の取付け/Attaching a stock card
+届いた商品の品番と数を予定と比べる作業は？/What is comparing arrived items and quantities with the plan?|違いがあれば格納する前に報告します。/Report differences before putting goods away.
+確認が終わった商品を決められた棚に入れる作業は？/What is putting checked goods on the assigned shelf?|置いた場所も正しく記録します。/Record the location accurately too.
+品名、ロット、数を書いた札を貨物に付ける作業は？/What is attaching a card with item name, lot and quantity?|後で貨物を見分けやすくします。/It makes the goods easy to identify later.
+@5|固定ロケーション/Fixed location|フリーロケーション/Free location|ダブルトランザクション/Double transaction
+いつも同じ商品を同じ棚に置く方法は？/Which method always puts the same item on the same shelf?|商品の場所を覚えやすい方法です。/It makes locations easy to remember.
+空いている棚ならどこにでも置き、場所を記録する方法は？/Which method uses any empty shelf and records the location?|場所を有効に使えますが、記録が大切です。/It saves space but depends on accurate records.
+取り出す棚と補充用の在庫の場所を分ける方法は？/Which method separates the picking shelf from reserve stock?|取り出す場所の在庫が減ったら補充します。/Refill the picking area when stock runs low.
+@5|シングルピッキング/Single-order picking|トータルピッキング/Total picking|補充/Replenishment
+A店の注文を全部集めてから、B店の注文を集める方法は？/Which method finishes store A’s order before starting store B’s?|注文ごとに一つずつ集めます。/Collect one order at a time.
+A店、B店、C店の同じ商品をまとめて集め、後で分ける方法は？/Which method collects the same item for stores A, B and C, then sorts it?|集めた後に店ごとに仕分けます。/Sort by store after collecting.
+少なくなった棚に、保管場所から商品を移す作業は？/What is moving stock from reserve to a shelf that is running low?|棚の商品がなくなるのを防ぎます。/It prevents the picking shelf from running out.
+@3|一斉棚卸/Full stocktake|循環棚卸/Cycle count|帳簿棚卸/Book inventory
+作業を止め、倉庫の全部の商品を同じ日に数える方法は？/Which method stops work and counts everything on the same day?|全部の在庫を一度に確認します。/It checks all stock at one time.
+今日はA棚、明日はB棚と、順番に数える方法は？/Which method counts shelf A today and shelf B tomorrow?|作業を続けながら少しずつ確認できます。/Stock is checked little by little while work continues.
+商品を数えず、入庫と出庫の記録から在庫を計算する方法は？/Which method calculates stock from receipts and releases without counting?|実際の数とは別に確認が必要です。/The actual quantity still needs checking.
+@5|先入先出/First in, first out|先に期限が切れる物から出す/First expired, first out|指定されたロットを出す/Release the specified lot
+先月と今月に入庫した同じネジがあります。先月の分から出す方法は？/The same screws arrived last month and this month. What is releasing last month’s first?|先に入った物を先に出します。/What came in first goes out first.
+後で入庫したパンのほうが賞味期限が早いです。そのパンから出す考え方は？/Bread that arrived later expires sooner. What is releasing it first?|入庫した日ではなく期限で選びます。/Choose by expiry date, not arrival date.
+指示書に「ロットB7」と書いてあります。どう出しますか。/The order states “lot B7”. How do you release goods?|指示がある場合は指示を優先します。/A specific instruction takes priority.
+@4|検数/Counting check|検貫/Weighing check|外装検査/Outer packaging check
+伝票には40箱とあります。40箱あるか確認する作業は？/The slip says 40 boxes. What is checking that there are 40?|貨物の個数を確認します。/It confirms the number of items.
+一箱ずつ重さが違う魚を実際に量る作業は？/What is actually weighing fish boxes that each differ in weight?|不定貫貨物は箱ごとの重さが違います。/Variable-weight cargo differs box by box.
+箱に穴、濡れ、つぶれがないかを見る作業は？/What is checking boxes for holes, wetness or crushing?|中身が傷んでいる可能性も考えます。/The contents may also be damaged.
+@3|サンプル出庫/Sample release|滅却/Disposal of stock|名義変更/Change of ownership
+検査のため、指示された数だけ商品を取り出すことは？/What is taking out a specified quantity for testing?|残った数と取り出した履歴を記録します。/Record what remains and what was taken.
+寄託者の指示で、売れない貨物を処分することは？/What is disposing of unsellable goods on the depositor’s instruction?|対象とロットを確認してから行います。/Check the item and lot first.
+貨物を動かさず、持ち主だけをA社からB社に変えることは？/What is changing the owner from firm A to firm B without moving goods?|貨物の場所は同じで、記録が変わります。/The goods stay put and the records change.

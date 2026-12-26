@@ -1,0 +1,40 @@
+@2|1,100×1,100 mm/1,100 × 1,100 mm|1,200×1,000 mm/1,200 × 1,000 mm|1,100×900 mm/1,100 × 900 mm
+11型パレットの大きさは？/What size is a type 11 pallet?|縦と横が同じ長さです。/Both sides are the same length.
+12型パレットの大きさは？/What size is a type 12 pallet?|長い辺が1,200 mmです。/The longer side is 1,200 mm.
+9型パレットの大きさは？/What size is a type 9 pallet?|短い辺が900 mmです。/The shorter side is 900 mm.
+@2|二方差しパレット/Two-way entry pallet|四方差しパレット/Four-way entry pallet|両面使用パレット/Reversible pallet
+向かい合う2つの面だけからフォークを入れるパレットは？/Which pallet accepts forks from only two opposite sides?|差込口が2方向にあります。/It has openings on two sides.
+前後左右のどこからでもフォークを入れられるパレットは？/Which pallet accepts forks from front, back, left and right?|差込口が4方向にあります。/It has openings on four sides.
+上と下のどちらの面にも荷を載せられるパレットは？/Which pallet can hold a load on either its top or bottom face?|裏返しても使えます。/It can be turned over and used.
+@2|木製パレット/Wooden pallet|プラスチックパレット/Plastic pallet|紙製パレット/Paper pallet
+釘が出ていないか、板が割れていないかを特に見るパレットは？/Which pallet needs a check for raised nails and split boards?|木の板と釘で作られています。/It is made with boards and nails.
+木より水に強く、洗いやすい樹脂のパレットは？/Which resin pallet resists water better than wood and is easy to wash?|食品の倉庫でもよく使われます。/It is common in food warehouses.
+とても軽いが、水に濡れると弱くなるパレットは？/Which very light pallet becomes weak when wet?|紙は水で強度が下がります。/Water reduces the strength of paper.
+@2|ドライコンテナ/Dry container|リーファーコンテナ/Reefer container|タンクコンテナ/Tank container
+衣類や機械など、温度管理がいらない貨物を入れるコンテナは？/Which container carries clothes or machines needing no temperature control?|一般の貨物に使います。/It is for general cargo.
+冷凍エビを船で運ぶとき、電源につなぐコンテナは？/Which container is plugged in to ship frozen shrimp by sea?|冷やす装置に電気が必要です。/Its cooling unit needs power.
+液体を直接入れて運ぶ円筒形のコンテナは？/Which cylinder-shaped container carries liquid directly?|液体用のタンクが付いています。/It has a tank for liquids.
+@2|約6 m/About 6 m|約12 m/About 12 m|約2.4 m/About 2.4 m
+20フィートコンテナの長さは？/How long is a 20-foot container?|1フィートは約30 cmです。/One foot is about 30 cm.
+40フィートコンテナの長さは？/How long is a 40-foot container?|20フィートの約2倍です。/It is about twice a 20-foot container.
+海上コンテナの一般的な幅は？/What is the usual width of a sea container?|長さが違っても幅は同じぐらいです。/The width stays similar for different lengths.
+@2|平ボディ車/Flatbed truck|バン車/Box truck|ウイング車/Wing truck
+屋根がなく、上から長い鉄骨を積める車は？/Which truck has no roof, so long steel can be loaded from above?|雨に弱い荷にはシートを掛けます。/Cover goods that cannot get wet.
+箱型の荷台で、主に後ろの扉から積む車は？/Which truck has a box body loaded mainly through rear doors?|雨やほこりから荷を守れます。/The box protects goods from rain and dust.
+箱型の荷台の横が大きく上に開く車は？/Which truck’s box body opens upward along the sides?|横からフォークリフトで積みやすい車です。/Forklifts can load it easily from the side.
+@2|ユニック車/Truck with crane|パワーゲート車/Tail-lift truck|冷凍車/Freezer truck
+車に付いたクレーンで重い機械を荷台に載せられるのは？/Which truck uses its own crane to load a heavy machine?|クレーンの操作には資格が必要です。/Operating the crane requires qualifications.
+荷台の後ろの板が上下し、台車を地面から載せられるのは？/Which truck has a rear plate that lifts carts from the ground?|ホームがない場所でも荷を上げ下げできます。/It works even where there is no dock.
+冷凍食品の温度を守ってスーパーへ運ぶ車は？/Which truck keeps food frozen on the way to a supermarket?|荷台を冷やす装置があります。/It has a unit that cools the cargo area.
+@2|シャーシ/Chassis|トラクターヘッド/Tractor unit|コンテナ/Container
+海上コンテナを載せて引かれる、車輪の付いた台は？/What is the wheeled frame that carries a sea container?|自分では走らず、引かれて動きます。/It is pulled and cannot drive itself.
+エンジンと運転席があり、台を引く車は？/Which vehicle has the engine and cab and pulls the frame?|後ろの台と荷を引きます。/It pulls the frame and load behind it.
+船、鉄道、トラックで荷を入れたまま運べる箱は？/Which box moves by ship, rail and truck without unloading?|中の貨物を積み替えずに運べます。/The cargo inside need not be transferred.
+@2|バンニング/Vanning|デバンニング/Devanning|ラッシング/Lashing
+輸出する商品をコンテナの中に積む作業は？/What is loading export goods into a container?|コンテナに貨物を入れます。/Goods go into the container.
+輸入コンテナから商品を取り出す作業は？/What is taking goods out of an import container?|コンテナから貨物を出します。/Goods come out of the container.
+輸送中に荷が動かないよう、ベルトなどで固定する作業は？/What is securing cargo with straps so it does not move?|荷崩れを防ぐ作業です。/It prevents the load from collapsing.
+@2|玉掛け/Slinging|クレーン操作/Crane operation|合図/Signalling
+つり上げる荷にワイヤロープを掛ける作業は？/What is attaching wire ropes to a load to be lifted?|荷に掛ける作業と外す作業の両方を含みます。/It includes attaching and removing the ropes.
+ボタンやレバーで荷を上下左右に動かす作業は？/What is moving a hung load using buttons or levers?|つり荷の下に人がいないことを確認します。/Check that nobody is under the load.
+手や笛で、運転者に「上げる」「止める」を伝えることは？/What is telling the operator “raise” or “stop” by hand or whistle?|決められた方法で一人が伝えます。/One person signals in the agreed way.

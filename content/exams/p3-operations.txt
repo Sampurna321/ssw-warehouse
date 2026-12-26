@@ -1,0 +1,40 @@
+@5|数え直してから報告する/Recount, then report|別に置いて報告する/Set aside and report|そのまま格納する/Put it away as normal
+入庫予定は50箱ですが、数えたら48箱でした。まずどうしますか。/50 boxes were due but you count 48. What do you do first?|数え間違いもあるので、もう一度確認します。/Check again in case you miscounted.
+届いた箱の一つがつぶれています。どうしますか。/One delivered box is crushed. What do you do?|正常な商品と混ざらないようにします。/Keep it from mixing with good stock.
+品番、ロット、数、外装が全部正しいです。どうしますか。/Item, lot, count and packaging are all correct. What do you do?|指定された場所に入れて記録します。/Put it in the assigned place and record it.
+@5|重い箱を下に積む/Put heavy boxes at the bottom|段ごとに向きを変える/Turn each layer|少し下げてパレット内に収める/Move it inside the pallet edge
+25 kgの箱と5 kgの箱を同じパレットに積みます。どうしますか。/You stack 25 kg and 5 kg boxes on one pallet. What do you do?|重心が低くなり、下の箱もつぶれにくくなります。/It lowers the centre of gravity and avoids crushing.
+棒積みの箱が横にずれやすいです。積み方をどう変えますか。/Column-stacked boxes slip sideways. How do you change the stacking?|上下の箱が組み合って崩れにくくなります。/The layers lock together and hold better.
+箱がパレットの端から8 cm出ています。どうしますか。/A box sticks out 8 cm beyond the pallet edge. What do you do?|はみ出すと箱がぶつかって壊れます。/Overhanging boxes get hit and damaged.
+@5|棒積み/Column stacking|交互積み/Alternating stacking|レンガ積み/Brick stacking
+箱の角を全部そろえ、上からの重さに強い積み方は？/Which pattern aligns all corners and resists weight from above?|毎段同じ向きに積みます。/Every layer faces the same way.
+1段の中は同じ向きで、次の段を90度回す積み方は？/Which pattern keeps one direction per layer and turns the next 90°?|正方形に近いパレットに合います。/It suits pallets that are nearly square.
+1段の中に縦と横の箱があり、次の段を180度回す積み方は？/Which pattern mixes directions in a layer and turns the next 180°?|上下で箱の合わせ目がずれます。/The joints of the layers do not line up.
+@5|A-03-2の棚を見る/Look at shelf A-03-2|A-02-3の棚を見る/Look at shelf A-02-3|B-03-2の棚を見る/Look at shelf B-03-2
+指示は「A列、3番の棚、2段目」です。どうしますか。/The instruction is row A, bay 3, level 2. What do you do?|列、棚、段の順に読みます。/Read it as row, bay, level.
+指示は「A列、2番の棚、3段目」です。どうしますか。/The instruction is row A, bay 2, level 3. What do you do?|棚の番号と段の番号を逆にしません。/Do not swap bay and level.
+指示は「B列、3番の棚、2段目」です。どうしますか。/The instruction is row B, bay 3, level 2. What do you do?|最初の文字は列を表します。/The first letter is the row.
+@5|伝票と行き先を運転者と確認する/Check slips and destination with the driver|最後に降ろす荷から積む/Load the last delivery first|左右の重さをそろえる/Balance the weight left and right
+出庫の貨物を運転者に渡します。渡す前に何をしますか。/You will hand goods to the driver. What do you do beforehand?|違う車に渡す間違いを防ぎます。/It prevents giving goods to the wrong truck.
+一台でA店、B店の順に届けます。後ろの扉だけの車です。どう積みますか。/One rear-door truck delivers to store A, then B. How do you load?|先に行くA店の荷を扉の近くに置きます。/Store A’s goods stay near the door.
+荷台の右側だけに重い荷があります。どうしますか。/Heavy goods are only on the right of the truck bed. What do you do?|片寄ると車が倒れやすくなります。/An uneven load can tip the truck.
+@3|出庫せずに確認する/Do not release, and check|期限の早い物を出す/Release the earlier expiry|他の荷から離す/Move it away from other goods
+出庫指図書の品番と棚の商品の品番が一文字違います。どうしますか。/The item code on the order differs by one character. What do you do?|似ていても別の商品です。/Similar codes can be different products.
+期限順の指示です。3月と5月に期限が切れる物があります。どうしますか。/You release by expiry. Some expire in March and some in May. What do you do?|先に期限が切れる物から使います。/Use what expires first.
+お茶の近くに、においの強い石けんが置いてあります。どうしますか。/Strongly scented soap is stored next to tea. What do you do?|お茶はにおいを吸いやすい商品です。/Tea absorbs smells easily.
+@4|2027年3月10日/10 March 2027|2027年10月3日/3 October 2027|2027年3月1日/1 March 2027
+賞味期限「2027.03.10」はいつですか。年、月、日の順です。/When is the best-before date 2027.03.10 in year-month-day order?|03が月、10が日です。/03 is the month and 10 is the day.
+期限「03／10／2027」はいつですか。日、月、年の順と書いてあります。/When is 03/10/2027 if marked day-month-year?|03が日、10が月です。/03 is the day and 10 is the month.
+製造日「270301」はいつですか。年、月、日が2文字ずつです。/When is production date 270301, with two digits each for year, month, day?|27が年、03が月、01が日です。/27 is the year, 03 the month and 01 the day.
+@3|温度を記録し、すぐ報告する/Record the temperature and report at once|濡れない場所に移して報告する/Move it somewhere dry and report|触らずに報告する/Report without touching
+−18℃以下の冷凍庫が−10℃になっています。どうしますか。/A freezer that should be −18°C or below reads −10°C. What do you do?|品質に影響するので早い判断が必要です。/Quality is at risk, so a quick decision is needed.
+天井から雨水が落ち、まだ濡れていない紙の箱に近づいています。どうしますか。/Rain drips from the ceiling near paper cartons that are still dry. What do you do?|貨物を守り、雨漏りの場所も伝えます。/Protect the goods and report the leak.
+薬品の袋が破れ、知らない白い粉が出ています。どうしますか。/A chemical bag is torn and unknown white powder is out. What do you do?|体に害がある可能性があります。/It could harm your health.
+@6|水平に貼り直す/Reapply it straight|正しいラベルに替える/Replace with the correct label|印刷し直す/Print it again
+貼ったラベルが見本より大きく傾いています。どうしますか。/The label you applied is far more tilted than the sample. What do you do?|見本の位置と向きに合わせます。/Match the sample’s position and angle.
+青い商品に「赤」と書かれたラベルが付いています。どうしますか。/A blue product has a label saying “red”. What do you do?|中身と表示が違うと誤出荷になります。/A mismatch leads to a wrong shipment.
+バーコードの線がかすれて読めません。まだ貼っていません。どうしますか。/The barcode is faded and unreadable. It is not applied yet. What do you do?|貼る前に読めることを確認します。/Check that it scans before applying.
+@5|注文を分けて置く/Keep the orders apart|足りないことを報告する/Report the shortage|次の棚に進む/Go on to the next shelf
+二つの店の注文を一台の台車で集めます。どうしますか。/You collect orders for two stores on one cart. What do you do?|混ざらないように箱や段で分けます。/Use separate boxes or levels to avoid mixing.
+リストは10個ですが、棚には7個しかありません。どうしますか。/The list says 10 but the shelf has only 7. What do you do?|違う商品で数を合わせてはいけません。/Never make up the number with another item.
+リストは6個です。正しい商品を6個取り、確認も終わりました。どうしますか。/The list says 6. You took 6 correct items and checked them. What do you do?|一つの棚ごとに確認を終えてから進みます。/Finish checking each shelf before moving on.

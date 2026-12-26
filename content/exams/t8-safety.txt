@@ -1,0 +1,40 @@
+@9|整理/Seiri, sort out|整頓/Seiton, set in order|清掃/Seisō, clean
+いる物といらない物を分け、いらない物を捨てる。5Sのどれですか。/You separate needed from unneeded items and discard the latter. Which S?|まず不要な物を減らします。/First reduce unnecessary things.
+ハンドリフトを決めた場所に戻し、名前を表示する。5Sのどれですか。/You return the pallet truck to its marked, named place. Which S?|誰でもすぐ使えるようにします。/Anyone can then find it quickly.
+床のごみとほこりを取り、機械もふく。5Sのどれですか。/You remove floor dirt and wipe the machine. Which S?|汚れを取りながら異常も見つけます。/You can spot problems while cleaning.
+@9|清潔/Seiketsu, keep clean|しつけ/Shitsuke, follow rules|指差呼称/Point and call
+毎日確認表を使い、きれいな職場を保つ。5Sのどれですか。/You use a daily checklist to keep the workplace clean. Which S?|整理、整頓、清掃を続けた状態です。/It maintains the first three steps.
+言われなくても全員がルールを守る習慣を作る。5Sのどれですか。/Everyone builds the habit of following rules unprompted. Which S?|決めたことを守る習慣です。/It is the habit of doing what was agreed.
+対象を指で差し、「ブレーキよし！」と声に出す確認は？/What is pointing at something and saying “Brake OK!”?|うっかりした間違いを減らします。/It reduces careless mistakes.
+@8|黄色と黒のしま/Yellow and black stripes|赤い丸に斜めの線/Red circle with a diagonal line|緑の地に走る人/Running person on green
+段差や低い天井など、注意が必要な場所の印は？/Which marking warns of steps or low ceilings?|ぶつかる危険や転ぶ危険に注意します。/Watch out for collisions and trips.
+してはいけないことを示す標識の形は？/Which sign shape shows something is forbidden?|赤い線は禁止を表します。/The red line means prohibition.
+火事のときに外へ出る口を示す標識は？/Which sign shows the way out in a fire?|避難のための非常口です。/It marks an emergency exit.
+@8|青い丸の標識/Blue circle sign|赤い四角の標識/Red square sign|緑に白い十字の標識/White cross on green
+「安全帽を着用」など、必ずすることを示す標識は？/Which sign shows something you must do, such as wear a helmet?|青い丸は指示を表します。/A blue circle gives an instruction.
+消火器など、火を消す道具の場所を示す標識は？/Which sign shows where fire equipment such as extinguishers is?|赤は防火に関係する色です。/Red relates to firefighting.
+救急箱など、手当てをする場所を示す標識は？/Which sign shows where first aid is available?|緑は安全や救護を表します。/Green stands for safety and first aid.
+@9|炎のマーク/Flame symbol|ガスボンベのマーク/Gas cylinder symbol|腐食性のマーク/Corrosion symbol
+引火しやすいスプレー缶に付く絵表示は？/Which symbol appears on a flammable spray can?|火や熱い物から離します。/Keep it away from fire and heat.
+高い圧力のガスが入った容器に付く絵表示は？/Which symbol appears on a container of gas under pressure?|熱すると破裂する危険があります。/It may burst if heated.
+皮膚に付くとひどいやけどになる薬品の絵表示は？/Which symbol appears on a chemical that severely burns skin?|手と金属に液体が落ちる絵です。/The picture shows liquid falling on a hand and metal.
+@9|ドクロのマーク/Skull and crossbones|感嘆符のマーク/Exclamation mark symbol|魚と木のマーク/Fish and tree symbol
+少し飲んだだけでも命に危険がある薬品の絵表示は？/Which symbol marks a chemical that can kill in small amounts?|強い急性毒性を表します。/It shows severe acute toxicity.
+皮膚や目に軽い刺激がある薬品の絵表示は？/Which symbol marks a chemical that irritates skin or eyes?|刺激などの有害性に注意します。/Take care with irritants and similar hazards.
+川や海の生き物に害がある薬品の絵表示は？/Which symbol marks a chemical harmful to life in rivers and seas?|排水に流してはいけません。/Never pour it down the drain.
+@9|どんな危険があるか話す/Discuss what dangers exist|重要な危険を選ぶ/Choose the key dangers|具体的な対策を考える/Think of specific measures
+KYTで、絵を見て最初に行うことは？/In hazard training, what do you do first after seeing the picture?|まず多くの意見を出します。/First collect many ideas.
+KYTで、危険をいくつか出した後に行うことは？/In hazard training, what comes after listing several dangers?|特に危ない点に印を付けます。/Mark the points that are especially dangerous.
+KYTで、特に危ない点を決めた後に行うことは？/In hazard training, what comes after deciding the key danger?|「あなたならどうする」と考えます。/Ask what you would do about it.
+@3|頭を守り、棚から離れる/Protect your head and leave the shelves|作業を止めて動かない/Stop work and stay put|高い所へ避難する/Go to higher ground
+地震で強く揺れ始めました。まず何をしますか。/Strong earthquake shaking begins. What do you do first?|落ちてくる貨物に注意します。/Watch out for falling cargo.
+停電で急に真っ暗になりました。まず何をしますか。/A blackout makes everything dark. What do you do first?|周りが見えないまま動くと危険です。/Moving when you cannot see is dangerous.
+海の近くで津波警報が出ました。どうしますか。/A tsunami warning is issued near the sea. What do you do?|荷物を取りに戻ってはいけません。/Never go back for belongings.
+@8|歩行者用の通路/Pedestrian walkway|フォークリフト専用の通路/Forklift-only aisle|立入禁止の場所/No-entry area
+倉庫の中を歩いて移動するとき、使う場所は？/Where should you walk inside the warehouse?|白線などで区切られています。/It is marked with lines.
+人と車両を分けるため、歩いて入らない車両の道は？/Which vehicle route should walkers stay out of?|車両との衝突を防ぎます。/This prevents collisions.
+関係者も許可なく入れない、危険な場所は？/Which dangerous place can nobody enter without permission?|ロープや標識より先に入りません。/Do not go past the rope or sign.
+@8|ヒヤリハットとして報告する/Report it as a near miss|労働災害として報告する/Report it as a work accident|機械の故障として報告する/Report it as a machine fault
+箱が落ちてきましたが、誰にも当たりませんでした。どうしますか。/A box fell but hit nobody. What do you do?|けががなくても次の事故を防ぐために伝えます。/Even without injury, reporting prevents the next accident.
+作業中に指の骨を折りました。会社はどう扱いますか。/A worker breaks a finger on the job. How is it treated?|仕事中のけがは隠してはいけません。/Never hide an injury at work.
+コンベアからいつもと違う音がします。どうしますか。/A conveyor is making an unusual noise. What do you do?|止めて担当者に点検を頼みます。/Stop it and ask staff to inspect it.

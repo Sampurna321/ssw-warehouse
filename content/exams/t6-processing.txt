@@ -1,0 +1,40 @@
+@6|値札付け/Price tagging|セット組み/Kit assembly|封入/Inserting
+Tシャツに値段の書かれた札を付ける作業は？/What is attaching a price tag to a T-shirt?|タグガンなどを使います。/Use a tool such as a tag gun.
+石けんとタオルを一つの箱に入れ、贈り物にする作業は？/What is putting soap and a towel in one box as a gift?|複数の商品を一組にします。/Several products become one set.
+商品の箱に説明書を入れる作業は？/What is putting an instruction leaflet in the product box?|入れ忘れや入れすぎがないか確認します。/Check that none are missing or doubled.
+@6|タグガン/Tag gun|ストレッチマシン/Stretch-wrapping machine|結束機/Strapping machine
+細いプラスチックのピンで、服に札を付ける道具は？/Which tool attaches tags to clothes with thin plastic pins?|針で指や商品を傷つけないようにします。/Keep the needle away from fingers and goods.
+パレットの荷を透明なフィルムで巻く機械は？/Which machine wraps a pallet load in clear film?|荷崩れとほこりを防ぎます。/It helps prevent collapse and dust.
+PPバンドを箱に掛けて締める機械は？/Which machine tightens plastic straps around a box?|箱が開いたり離れたりするのを防ぎます。/It keeps boxes closed and together.
+@6|気泡緩衝材/Bubble wrap|段ボール/Corrugated cardboard|ストレッチフィルム/Stretch film
+空気の粒でガラスのコップを守る材料は？/Which material protects glasses with small air bubbles?|商品に巻いて衝撃を和らげます。/Wrap it around items to soften impact.
+波形の紙をはさんで作られ、輸送用の箱になる材料は？/Which material with a wavy paper layer is used for shipping boxes?|軽くて丈夫ですが、水に弱い材料です。/It is light and strong but weak against water.
+伸ばしながら巻き、パレットの箱をまとめる材料は？/Which material is stretched around boxes on a pallet?|下の部分もパレットと一緒に巻きます。/Wrap the base together with the pallet.
+@6|一の字貼り/Single-strip taping|H貼り/H taping|米の字貼り/Star taping
+箱の合わせ目に、テープを一本だけ貼る方法は？/Which method uses just one strip along the box seam?|軽い物に使う簡単な貼り方です。/It is a simple method for light items.
+中央と両端の隙間をふさぎ、ほこりを防ぐ貼り方は？/Which method seals the centre and both edges against dust?|テープの形がHに見えます。/The tape forms the letter H.
+縦、横、斜めに貼り、重い物の箱の底を強くする方法は？/Which method uses vertical, horizontal and diagonal strips for heavy items?|教本の4種類の中で最も強い貼り方です。/It is the strongest of the four in the textbook.
+@6|検針/Needle detection|採寸/Measuring size|縫製/Sewing
+服の中に折れた針がないか機械で調べる作業は？/What is using a machine to look for broken needles in clothes?|お客様のけがを防ぎます。/It protects customers from injury.
+服の丈や幅を測る作業は？/What is measuring the length and width of clothes?|指示された位置を測ります。/Measure at the specified points.
+取れたボタンを糸で付け直す作業は？/What is sewing a loose button back on?|直した後は針の数も確認します。/Afterwards, count the needles too.
+@6|作業計画/Work planning|作業準備/Work preparation|進捗管理/Progress control
+必要な人数と時間を最初に決めることは？/What is deciding the staff and time needed at the start?|作業の内容と納期から考えます。/Base it on the task and deadline.
+始める前に台を清掃し、道具と資材をそろえることは？/What is cleaning the table and gathering tools before starting?|足りない物に早く気づけます。/You notice missing items early.
+途中で完成数を数え、予定と比べることは？/What is counting finished items midway and comparing with the plan?|遅れがあれば早く相談します。/If you are behind, ask for help early.
+@6|見本と比べる/Compare with the sample|作業を止めて報告する/Stop and report|数を確認して戻す/Count and return them
+ラベルを貼る正しい位置を知りたい。どうしますか。/You want to know the correct label position. What do you do?|位置と向きを見本で確認します。/Check position and direction on the sample.
+同じ印刷の間違いが続けて見つかりました。どうしますか。/You keep finding the same printing error. What do you do?|続けると不良品が増えます。/Continuing would create more defects.
+作業が終わり、ラベルが12枚余りました。どうしますか。/You finish with 12 labels left over. What do you do?|貼り忘れがないかも確認できます。/This also helps reveal missed labels.
+@6|開梱/Unpacking|詰め替え/Repacking into another container|カッティング/Cutting to size
+届いた段ボール箱を開け、中身を出す作業は？/What is opening a delivered carton and taking out the contents?|中の商品を刃物で傷つけないようにします。/Take care not to cut the goods inside.
+大きい袋の豆を500 gの袋に分ける作業は？/What is moving beans from a large sack into 500 g bags?|違う容器や量に入れ直します。/Goods go into different containers or amounts.
+長い布を注文の3 mに切る作業は？/What is cutting a long cloth to the ordered 3 m?|長さを確認してから切ります。/Check the length before cutting.
+@6|良品/Good item|不良品/Defective item|返品/Returned item
+検査の基準に合い、出荷できる商品は？/What is an item that meets the standard and can ship?|基準に合うことを確認した商品です。/It has been checked against the standard.
+傷や汚れがあり、出荷できない商品は？/What is an item that cannot ship because it is scratched or dirty?|正常な商品と分けて置きます。/Keep it apart from good stock.
+一度売れた後、店やお客様から戻ってきた商品は？/What is an item sent back by a shop or customer?|もう一度売れるか検査します。/Inspect whether it can be sold again.
+@6|専用のバンドカッターで切る/Cut with a proper strap cutter|隙間に緩衝材を入れる/Fill the gap with cushioning|フィルムを巻き直す/Rewrap with film
+箱の強く張ったバンドを外したい。安全な方法は？/You need to remove a tight strap. What is the safe way?|切ったバンドは跳ねるので、顔を近づけません。/Cut straps spring back, so keep your face away.
+箱の中で商品が動いて音がします。どうしますか。/The product moves and rattles in its box. What do you do?|輸送中の破損を防ぎます。/This prevents damage in transit.
+パレットの荷を包むフィルムが緩んで外れそうです。どうしますか。/The film on a pallet load is loose and slipping. What do you do?|荷崩れする前に固定し直します。/Secure it again before the load collapses.

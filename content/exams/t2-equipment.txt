@@ -1,0 +1,40 @@
+@2|カウンターバランスフォークリフト/Counterbalance forklift|リーチフォークリフト/Reach truck|オーダーピッキングトラック/Order-picking truck
+後ろに重りがあり、多くは座って運転する車両は？/Which truck has a rear counterweight and is usually driven seated?|後ろの重りで前の荷とバランスを取ります。/The rear weight balances the load in front.
+立って運転し、フォークが前後に動く車両は？/Which truck is driven standing and moves its forks forward and back?|狭い通路でも使いやすい車両です。/It works well in narrow aisles.
+運転台も上がり、高い棚の商品を取れる車両は？/Which truck raises the operator to pick from high shelves?|人が乗る台も一緒に上がります。/The operator platform rises too.
+@2|ハンドリフト/Hand pallet truck|カゴ台車/Roll cage|ドーリー/Dolly
+フォークをパレットに入れ、手で少し上げて運ぶ道具は？/Which tool lifts a pallet slightly by hand to move it?|パレットを近くまで運ぶときに使います。/Use it to move pallets short distances.
+柵で囲まれ、荷物を積んで押す台車は？/Which cart has cage sides to hold goods?|柵が荷物の落下を防ぎます。/The sides help stop goods falling.
+取っ手がなく、平らな台に車輪だけが付いた道具は？/Which is a flat platform with wheels and no handle?|折りたたみコンテナなどを載せて動かします。/It moves items such as folding containers.
+@2|AGV/AGV|AMR/AMR|AGF/AGF
+床の磁気テープなど、決められた経路を走る無人の車は？/Which driverless vehicle follows a set route such as floor tape?|決められた経路に沿って走ります。/It follows its set route.
+周りを自分で確認し、人や物を避けて進むロボットは？/Which robot senses its surroundings and steers around people and objects?|自分で経路を選んで進みます。/It chooses its own path.
+運転者がいなくてもパレットを上げ下げするフォークリフトは？/Which forklift raises and lowers pallets without a driver?|無人のフォークリフトです。/It is an automated guided forklift.
+@2|パレタイザー/Palletizer|デパレタイザー/Depalletizer|ソーター/Sorter
+流れてきた箱を自動でパレットに積む機械は？/Which machine automatically stacks incoming boxes on a pallet?|パレットへの積付けを自動で行います。/It automates pallet stacking.
+入荷したパレットの箱を自動でコンベアに移す機械は？/Which machine moves boxes from an arriving pallet onto a conveyor?|パレットから箱を降ろします。/It removes boxes from the pallet.
+バーコードを読み、箱を店ごとの列に分ける機械は？/Which machine reads barcodes and sends boxes to lanes for each store?|行き先別の仕分けを行います。/It sorts goods by destination.
+@2|台秤/Platform scale|採寸計量器/Dimension and weight scanner|ハンディターミナル/Handheld terminal
+箱の重さだけを量りたい。何を使いますか。/You only need the weight of a carton. What do you use?|台に載せて重さを量ります。/Place the item on the platform to weigh it.
+箱の縦、横、高さと重さを一度に測る機器は？/Which device measures length, width, height and weight at once?|寸法と重量を同時に測ります。/It captures size and weight together.
+棚の前でバーコードを読み、在庫データを送る機器は？/Which device reads barcodes at the shelf and sends stock data?|手に持って使う端末です。/It is a terminal held in the hand.
+@1|固定ラック/Fixed rack|移動ラック/Mobile rack|ネステナー/Nesting rack
+床に固定され、動かない棚は？/Which shelving is fixed to the floor and does not move?|いつも同じ場所にあります。/It always stays in one place.
+レールの上を棚が動き、通路の数を減らせる設備は？/Which shelving moves on rails so fewer aisles are needed?|必要な所だけ通路を開けます。/An aisle opens only where needed.
+使わないとき、重ねて片付けられる枠の形の棚は？/Which frame-type rack can be nested together when not in use?|パレットを置く枠で、空のときは場所を取りません。/The frames hold pallets and take little space when empty.
+@1|ドックレベラー/Dock leveler|ドックシェルター/Dock shelter|バースガイド/Berth guide
+トラックの荷台とホームの高さの違いを調整する設備は？/Which equipment adjusts the height difference between truck bed and dock?|段差をなくして荷役をしやすくします。/It bridges the step for safer handling.
+車両と建物の間から雨やほこりが入るのを防ぐ設備は？/Which equipment keeps rain and dust from entering between truck and building?|車両と入口の隙間をふさぎます。/It closes the gap around the truck.
+トラックを正しい位置まで真っすぐ後退させる目印は？/Which marker helps a truck reverse straight into position?|車輪の位置を案内します。/It guides the wheels into place.
+@1|荷物用エレベーター/Freight elevator|垂直自動搬送機/Vertical goods conveyor|コンベア/Conveyor
+表示を守れば、荷物と担当者が一緒に乗れる設備は？/Which equipment may carry goods and an attendant if the sign allows?|用途、定員、最大積載量を確認します。/Check the use, capacity and maximum load.
+人は絶対に乗らず、荷物だけを上の階に送る設備は？/Which equipment sends only goods, never people, to upper floors?|人の乗り込みは禁止です。/People must not ride it.
+ベルトやローラーで箱を続けて横に運ぶ設備は？/Which equipment moves boxes continuously on belts or rollers?|同じ流れで続けて運べます。/It carries items in a steady flow.
+@1|スプリンクラー/Sprinkler|消火器/Fire extinguisher|火災報知設備/Fire alarm system
+熱を感じて天井から水をまく設備は？/Which equipment senses heat and sprays water from the ceiling?|自動で水をまいて火を抑えます。/It sprays automatically to control a fire.
+安全ピンを抜き、ホースを火元に向けて使う物は？/Which item do you use by pulling a pin and aiming a hose at the fire?|小さい火の初期消火に使います。/It is for a small fire in its early stage.
+火や煙を感知し、ベルなどで人に知らせる設備は？/Which system detects fire or smoke and warns people with a bell?|早く気づいて避難するための設備です。/It helps people notice and evacuate early.
+@1|防火シャッター/Fire shutter|車止め/Vehicle stopper|免震装置/Seismic isolation device
+火事のときに閉まり、火が広がるのを防ぐ設備は？/Which equipment closes in a fire to stop it spreading?|下に荷物を置いてはいけません。/Never leave goods under it.
+車が決められた位置より先に入るのを防ぐ物は？/What stops a vehicle from going past a set point?|人や設備に車がぶつかるのを防ぎます。/It protects people and equipment from vehicles.
+地震の揺れが建物に伝わるのを減らす設備は？/Which equipment reduces earthquake shaking in the building?|建物と地面の間などに付けます。/It is fitted between building and ground.

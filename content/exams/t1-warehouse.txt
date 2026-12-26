@@ -1,0 +1,40 @@
+@1|1類倉庫などの普通倉庫/General warehouse|冷蔵倉庫/Cold warehouse|危険品倉庫/Dangerous goods warehouse
+家具や紙製品など、一般の貨物を保管する倉庫は？/Which warehouse stores general cargo such as furniture and paper?|一般の貨物は普通倉庫で保管します。/General cargo goes in a general warehouse.
+10℃以下で魚や肉を保管する倉庫は？/Which warehouse keeps fish and meat at 10°C or below?|冷蔵倉庫の温度は10℃以下です。/A cold warehouse operates at 10°C or below.
+ガソリンのように燃えやすい物を保管する倉庫は？/Which warehouse stores flammable goods such as gasoline?|危険物には専用の倉庫が必要です。/Dangerous goods need a dedicated facility.
+@1|野積倉庫/Open-air storage yard|貯蔵槽倉庫/Silo or tank warehouse|水面倉庫/Water-surface storage
+雨や日光に強いレンガを屋外で保管する場所は？/Where are weather-resistant bricks kept outdoors?|屋外の土地で保管する倉庫です。/This type uses open land.
+小麦を袋に入れず、大きなサイロで保管する倉庫は？/Which type keeps loose wheat in a large silo?|穀物や液体をタンクやサイロに入れます。/Grain and liquids go in silos or tanks.
+原木を水に浮かべて保管する倉庫は？/Which type keeps logs floating on water?|木材を水面で保管します。/Timber is stored on the water.
+@1|営業倉庫/Commercial warehouse|自家用倉庫/Private warehouse|トランクルーム/Trunk room
+国土交通大臣の登録を受け、他社の貨物を有料で保管する倉庫は？/Which is registered with the transport minister to store other firms’ cargo for a fee?|他人の貨物を預かる事業には登録が必要です。/Storing cargo for others as a business needs registration.
+メーカーが自分の会社の製品だけを置く倉庫は？/What is a manufacturer’s warehouse for only its own products?|自社の物だけを保管します。/It holds only the company’s own goods.
+個人の家財や衣類、書類などを預かる倉庫は？/Which facility stores household items, clothes and documents for individuals?|商品ではない物も預けられます。/People can store personal belongings.
+@1|C3級/Class C3|F1級/Class F1|F3級/Class F3
+5℃で保管する牛乳に合う冷蔵倉庫の級は？/Which class suits milk stored at 5°C?|C3級は−2℃より高く、10℃以下です。/C3 is above −2°C up to 10°C.
+−20℃で保管する冷凍食品に合う級は？/Which class suits frozen food stored at −20°C?|F1級は−18℃以下で、−24℃より高い温度です。/F1 covers −18°C down to just above −24°C.
+−32℃で保管する貨物に合う級は？/Which class suits cargo stored at −32°C?|F3級は−30℃以下で、−35℃より高い温度です。/F3 covers −30°C down to just above −35°C.
+@1|C2級/Class C2|C1級/Class C1|F2級/Class F2
+−5℃で保管する貨物に合う級は？/Which class suits cargo stored at −5°C?|C2級は−2℃以下で、−10℃より高い温度です。/C2 covers −2°C down to just above −10°C.
+−15℃で保管する貨物に合う級は？/Which class suits cargo stored at −15°C?|C1級は−10℃以下で、−18℃より高い温度です。/C1 covers −10°C down to just above −18°C.
+−26℃で保管する貨物に合う級は？/Which class suits cargo stored at −26°C?|F2級は−24℃以下で、−30℃より高い温度です。/F2 covers −24°C down to just above −30°C.
+@3|寄託者/Depositor|倉庫業者/Warehouse operator|運送業者/Carrier
+倉庫に貨物を預ける人や会社を何といいますか。/What is the person or company that entrusts goods to a warehouse?|貨物を預ける側です。/This party hands over goods for storage.
+預かった貨物を注意して保管する責任があるのは誰ですか。/Who must store entrusted cargo with proper care?|善管注意義務があります。/The operator has a duty of care.
+トラックで貨物を届け先まで運ぶのは誰ですか。/Who takes cargo to its destination by truck?|運送業者は輸送を担当します。/The carrier handles transport.
+@3|保管料/Storage fee|荷役料/Handling charge|運賃/Freight charge
+貨物を倉庫に置く期間に応じて払う料金は？/Which charge depends on how long goods stay in the warehouse?|貨物を預かるための料金です。/It pays for keeping the goods.
+貨物を倉庫に入れる作業や出す作業の料金は？/Which charge covers moving goods in and out of the warehouse?|作業に対する料金です。/It pays for the handling work.
+トラックで東京から大阪まで運ぶ料金は？/Which charge covers trucking goods from Tokyo to Osaka?|輸送に対する料金です。/It pays for transport.
+@3|第1期/Period 1|第2期/Period 2|第3期/Period 3
+三期制の契約です。8日に入庫した貨物はどの期ですか。/Under three-period billing, which period includes the 8th?|1日から10日までが第1期です。/Period 1 runs from the 1st to the 10th.
+三期制の契約です。11日に入庫した貨物はどの期ですか。/Under three-period billing, which period includes the 11th?|11日から20日までが第2期です。/Period 2 runs from the 11th to the 20th.
+三期制の契約です。25日に入庫した貨物はどの期ですか。/Under three-period billing, which period includes the 25th?|21日から月末までが第3期です。/Period 3 runs from the 21st to month end.
+@3|守秘義務/Duty of confidentiality|善管注意義務/Duty of care|寄託約款/Storage contract terms
+顧客の名前や貨物の情報を外の人に話さない義務は？/Which duty means not telling outsiders about customers or cargo?|仕事で知った情報を守ります。/Protect information learned at work.
+預かった貨物が壊れたり汚れたりしないように扱う義務は？/Which duty means keeping entrusted goods from damage or dirt?|専門の事業者として注意して扱います。/Handle goods with the care expected of a professional.
+貨物を預かる条件や責任を決めた契約のルールは？/What sets out the conditions and responsibilities for storing goods?|料金や責任の範囲も確認します。/It also covers charges and liability.
+@1|低温の場所/Low-temperature area|常温の場所/Room-temperature area|換気された専用の場所/Ventilated dedicated area
+「要冷蔵」と書かれたヨーグルトを置く場所は？/Where should yogurt marked “keep refrigerated” go?|表示された温度を守ります。/Follow the temperature on the label.
+温度の指定がない鉛筆の箱を置く場所は？/Where should cartons of pencils with no temperature rule go?|特別な温度管理は必要ありません。/No special temperature control is needed.
+強いにおいが出る塗料を置く場所は？/Where should paint with a strong smell go?|においが他の貨物に移ることを防ぎます。/This stops the smell from reaching other goods.

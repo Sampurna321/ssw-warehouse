@@ -1,0 +1,40 @@
+@8|非常停止ボタンを押す/Press the emergency stop|電源を切って担当者を呼ぶ/Turn off the power and call staff|作業を続ける/Keep working
+動いているコンベアに同僚の袖が入りました。まずどうしますか。/A colleague’s sleeve is caught in a moving conveyor. What do you do first?|すぐに機械を止めることが最優先です。/Stopping the machine at once comes first.
+コンベアに箱が詰まりました。人に危険はありません。どうしますか。/A box is jammed in the conveyor. Nobody is in danger. What do you do?|動いている機械に手を入れません。/Never put hands in a running machine.
+点検が終わり、コンベアは普通に動いています。どうしますか。/The check is done and the conveyor runs normally. What do you do?|異常がないことを確認しました。/You have confirmed there is no fault.
+@7|涼しい所で水分を取らせる/Give fluids in a cool place|救急車を呼ぶ/Call an ambulance|続けて様子を見守る/Keep watching over them
+同僚が暑さで少しめまいがします。返事は普通で、自分で飲めます。まずどうしますか。/A colleague is slightly dizzy from heat, answers normally and can drink. What first?|一人にせず、体も冷やします。/Do not leave them alone, and cool their body.
+同僚が暑さで倒れ、話していることが変です。どうしますか。/A colleague collapses in the heat and talks strangely. What do you do?|意識がおかしいときは急ぎます。/Confusion means it is urgent.
+涼しい所で休み、同僚は元気になってきました。どうしますか。/After resting somewhere cool, the colleague is recovering. What do you do?|また悪くなることがあるので離れません。/They may get worse again, so stay with them.
+@8|新しい安全帽に替える/Replace the helmet|手袋を外す/Take off the gloves|作業に合う手袋を着ける/Wear suitable gloves
+安全帽を高い所から落とし、小さなひびが見えます。どうしますか。/Your helmet fell from a height and shows a small crack. What do you do?|ひびがあると頭を守れません。/A cracked helmet cannot protect you.
+回っているドリルを使います。軍手が巻き込まれる危険があります。どうしますか。/You will use a rotating drill that could catch cotton gloves. What do you do?|回転する刃に手袋が巻き込まれます。/A rotating blade can pull in a glove.
+ささくれのある木のパレットを手で運びます。どうしますか。/You will carry splintered wooden pallets by hand. What do you do?|木のとげから手を守ります。/It protects your hands from splinters.
+@8|すぐにふき取る/Wipe it up at once|人を近づけず報告する/Keep people away and report|片付けて通路を空ける/Clear it from the aisle
+通路に水が少しこぼれています。どうしますか。/A little water has spilled in the aisle. What do you do?|人が滑って転ぶのを防ぎます。/It stops people slipping.
+薬品の容器が割れ、強いにおいがします。どうしますか。/A chemical container has broken and smells strong. What do you do?|吸い込むと危険な可能性があります。/Breathing it in could be dangerous.
+空の段ボールが非常口の前にあります。どうしますか。/Empty cartons are in front of the emergency exit. What do you do?|避難の邪魔になる物を置きません。/Nothing may block the escape route.
+@8|安定した踏み台を使う/Use a stable step|担当者に高い所作業車を頼む/Ask trained staff for a work platform|下の段から取る/Take it from the lower level
+手が少し届かない棚の軽い箱を取ります。どうしますか。/You need a light box on a shelf just out of reach. What do you do?|棚や箱に登ってはいけません。/Never climb on shelves or boxes.
+高さ6 mの照明を直す必要があります。どうしますか。/A light 6 m up needs repair. What do you do?|資格と墜落防止が必要な作業です。/It needs qualifications and fall protection.
+同じ商品が高い棚と腰の高さの棚にあります。指定はありません。どうしますか。/The same item is on a high shelf and at waist height, with no rule. What do you do?|安全で体も楽な場所を選びます。/Choose the safer and easier place.
+@11|扉の横に立って開ける/Stand to the side to open it|開けるのをやめて報告する/Stop opening and report|車が動かないことを確認する/Check the vehicle cannot move
+コンテナの扉を開けます。荷が落ちるかもしれません。どこに立ちますか。/You open a container door and cargo might fall. Where do you stand?|正面にいると荷が当たります。/Falling cargo could hit you in front.
+扉を少し開けたら、箱が寄りかかっているのが見えました。どうしますか。/You open the door slightly and see boxes leaning on it. What do you do?|無理に開けると荷が崩れます。/Forcing it open would make the cargo fall.
+荷台に入って荷降ろしを始めます。その前に何をしますか。/You will enter the truck bed to unload. What do you do first?|輪止めと駐車ブレーキを見ます。/Look at the chocks and parking brake.
+@3|大声で知らせる/Shout a warning|消火器で消す/Use an extinguisher|すぐ避難する/Evacuate at once
+倉庫で小さな火を見つけました。一番最初にすることは？/You find a small fire in the warehouse. What comes first?|周りの人に早く知らせます。/Let others know quickly.
+通報が終わり、火は小さく、後ろに逃げ道があります。訓練を受けた人は？/The call is made, the fire is small and an exit is behind you. What can a trained person do?|危なくなったらすぐにやめます。/Stop at once if it becomes dangerous.
+火が天井まで届きました。どうしますか。/The flames reach the ceiling. What do you do?|消火器ではもう消せません。/An extinguisher can no longer stop it.
+@8|前を引かずに押して運ぶ/Push it rather than pull|荷を減らして低くする/Reduce and lower the load|ストッパーを掛ける/Lock the wheels
+平らな床でカゴ台車を動かします。前は見えます。教本の基本は？/You move a roll cage on a flat floor with a clear view. What is the basic way?|足をひかれる事故を防ぎます。/It helps stop the wheels running over your feet.
+台車の荷が目の高さより上にあり、前が見えません。どうしますか。/The load is above eye level and blocks your view. What do you do?|見えないまま進んではいけません。/Never move without seeing ahead.
+カゴ台車を止めて、その場を離れます。どうしますか。/You stop a roll cage and leave it. What do you do?|床が少し傾いていても動き出します。/It can roll on even a slight slope.
+@9|責任者にすぐ相談する/Ask the supervisor right away|作業を中止する/Stop the work|予定どおり進める/Continue as planned
+今日の出庫が時間に間に合いそうにありません。どうしますか。/Today’s dispatch may not finish on time. What do you do?|早く伝えると人を増やせます。/Early notice allows extra help.
+外で荷降ろし中に雷が鳴り、風も強くなりました。どうしますか。/Thunder and strong wind start while you unload outside. What do you do?|安全な建物の中に入ります。/Go inside a safe building.
+人数も時間も予定どおりで、問題はありません。どうしますか。/Staff and time are on plan with no problems. What do you do?|途中の確認は続けます。/Keep checking progress as you go.
+@7|14時30分/14:30|15時15分/15:15|16時00分/16:00
+13時に始め、1時間30分かかる作業です。何時に終わりますか。/A task starts at 13:00 and takes 1 hour 30 minutes. When does it end?|13時に1時間30分を足します。/Add 1 hour 30 minutes to 13:00.
+13時30分に始め、作業は1時間30分、途中の休憩は15分です。何時に終わりますか。/A task starts at 13:30, takes 1 hour 30 minutes and has a 15-minute break. When does it end?|作業と休憩で1時間45分です。/Work and break take 1 hour 45 minutes.
+14時20分に始め、100分かかる作業です。何時に終わりますか。/A task starts at 14:20 and takes 100 minutes. When does it end?|100分は1時間40分です。/100 minutes is 1 hour 40 minutes.

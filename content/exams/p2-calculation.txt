@@ -1,0 +1,40 @@
+@12|96箱/96 boxes|120箱/120 boxes|144箱/144 boxes
+朝の在庫は150箱です。入庫が20箱、出庫が74箱ありました。残りは？/Morning stock is 150. 20 come in and 74 go out. What remains?|150＋20−74＝96です。/150 + 20 − 74 = 96.
+1段に15箱、8段積みます。全部で何箱ですか。/You stack 15 boxes per layer, 8 layers. How many boxes?|15×8＝120です。/15 × 8 = 120.
+1枚のパレットに36箱載ります。4枚では何箱ですか。/One pallet holds 36 boxes. How many are on 4 pallets?|36×4＝144です。/36 × 4 = 144.
+@12|3枚/3 pallets|4枚/4 pallets|5枚/5 pallets
+120箱あります。1枚に40箱載ります。パレットは最低何枚必要ですか。/There are 120 boxes, 40 per pallet. What is the minimum number of pallets?|120÷40＝3です。/120 ÷ 40 = 3.
+150箱あります。1枚に48箱載ります。パレットは最低何枚必要ですか。/There are 150 boxes, 48 per pallet. What is the minimum number of pallets?|3枚では144箱です。残りの6箱にもう1枚使います。/Three pallets hold 144, so 6 boxes need one more.
+230箱あります。1枚に50箱載ります。パレットは最低何枚必要ですか。/There are 230 boxes, 50 per pallet. What is the minimum number of pallets?|4枚では200箱なので、5枚必要です。/Four pallets hold 200, so you need 5.
+@4|0.6 ㎥/0.6 m³|0.06 ㎥/0.06 m³|6 ㎥/6 m³
+縦1 m、横1 m、高さ60 cmの箱の容積は？/What is the volume of a box 1 m × 1 m × 60 cm?|1×1×0.6＝0.6です。/1 × 1 × 0.6 = 0.6.
+縦50 cm、横40 cm、高さ30 cmの箱の容積は？/What is the volume of a box 50 × 40 × 30 cm?|0.5×0.4×0.3＝0.06です。/0.5 × 0.4 × 0.3 = 0.06.
+縦2 m、横1.5 m、高さ2 mの箱の容積は？/What is the volume of a box 2 m × 1.5 m × 2 m?|2×1.5×2＝6です。/2 × 1.5 × 2 = 6.
+@4|1.5 t/1.5 t|0.15 t/0.15 t|15 t/15 t
+1,500 kgは何tですか。/How many tonnes is 1,500 kg?|1,000 kgが1 tです。/1,000 kg is 1 t.
+1箱10 kgの荷が15箱あります。合計は何tですか。/There are 15 boxes of 10 kg each. How many tonnes in total?|150 kgは0.15 tです。/150 kg is 0.15 t.
+1袋750 kgのフレコンが20袋あります。合計は何tですか。/There are 20 bulk bags of 750 kg each. How many tonnes in total?|750×20＝15,000 kgです。/750 × 20 = 15,000 kg.
+@12|2時間/2 hours|2時間30分/2 hours 30 minutes|3時間/3 hours
+1人が1時間に40個作ります。2人で160個作る時間は？/One person makes 40 per hour. How long do 2 people need for 160?|2人で1時間に80個作ります。/Together they make 80 per hour.
+1人が1時間に20個作ります。4人で200個作る時間は？/One person makes 20 per hour. How long do 4 people need for 200?|4人で1時間に80個です。200÷80＝2.5です。/Together they make 80 per hour. 200 ÷ 80 = 2.5.
+1人が1時間に25個作ります。2人で150個作る時間は？/One person makes 25 per hour. How long do 2 people need for 150?|2人で1時間に50個作ります。/Together they make 50 per hour.
+@12|3人/3 people|4人/4 people|6人/6 people
+1人が1時間に30箱検品します。2時間で180箱検品します。最低何人ですか。/One person inspects 30 boxes per hour. What is the minimum staff for 180 in 2 hours?|1人が2時間で60箱です。180÷60＝3です。/Each does 60 in 2 hours. 180 ÷ 60 = 3.
+1人が1時間に25箱運びます。3時間で280箱運びます。最低何人ですか。/One person moves 25 boxes per hour. What is the minimum staff for 280 in 3 hours?|1人が75箱です。3人では225箱で足りません。/Each moves 75. Three people move only 225.
+1人が1時間に15個包みます。4時間で330個包みます。最低何人ですか。/One person wraps 15 per hour. What is the minimum staff for 330 in 4 hours?|1人が60個です。5人では300個で足りません。/Each wraps 60. Five people finish only 300.
+@12|20箱/20 boxes|25箱/25 boxes|33箱/33 boxes
+最大600 kgまで載せられます。1箱30 kgです。重さだけなら最大何箱ですか。/The limit is 600 kg and each box weighs 30 kg. By weight only, what is the maximum?|600÷30＝20です。/600 ÷ 30 = 20.
+最大380 kgまで載せられます。1箱15 kgです。重さだけなら最大何箱ですか。/The limit is 380 kg and each box weighs 15 kg. By weight only, what is the maximum?|25箱で375 kgです。26箱では390 kgになります。/25 boxes weigh 375 kg. 26 would weigh 390 kg.
+最大400 kgまで載せられます。1箱12 kgです。重さだけなら最大何箱ですか。/The limit is 400 kg and each box weighs 12 kg. By weight only, what is the maximum?|33箱で396 kgです。34箱では超えます。/33 boxes weigh 396 kg. 34 would exceed the limit.
+@4|240個/240 pieces|360個/360 pieces|480個/480 pieces
+1ケースに2ボール、1ボールに12個入ります。10ケースで何個ですか。/A case has 2 inner boxes of 12. How many pieces are in 10 cases?|2×12×10＝240です。/2 × 12 × 10 = 240.
+1ケースに6ボール、1ボールに10個入ります。6ケースで何個ですか。/A case has 6 inner boxes of 10. How many pieces are in 6 cases?|6×10×6＝360です。/6 × 10 × 6 = 360.
+1ケースに4ボール、1ボールに24個入ります。5ケースで何個ですか。/A case has 4 inner boxes of 24. How many pieces are in 5 cases?|4×24×5＝480です。/4 × 24 × 5 = 480.
+@3|2,400円/¥2,400|3,600円/¥3,600|4,800円/¥4,800
+保管料は1期1箱40円です。30箱を2期保管します。料金は？/Storage is ¥40 per box per period. What do 30 boxes cost for 2 periods?|40×30×2＝2,400です。/40 × 30 × 2 = 2,400.
+荷役料は1箱60円です。60箱を入庫します。料金は？/Handling is ¥60 per box. What does receiving 60 boxes cost?|60×60＝3,600です。/60 × 60 = 3,600.
+保管料は1期1箱80円です。20箱を3期保管します。料金は？/Storage is ¥80 per box per period. What do 20 boxes cost for 3 periods?|80×20×3＝4,800です。/80 × 20 × 3 = 4,800.
+@12|15セット/15 sets|18セット/18 sets|24セット/24 sets
+1セットに皿2枚とコップ1個を使います。皿30枚、コップ20個で最大何セットですか。/A set uses 2 plates and 1 cup. What is the maximum from 30 plates and 20 cups?|皿は15セット分しかありません。/The plates allow only 15 sets.
+1セットにペン3本とノート1冊を使います。ペン60本、ノート18冊で最大何セットですか。/A set uses 3 pens and 1 notebook. What is the maximum from 60 pens and 18 notebooks?|ノートは18セット分しかありません。/The notebooks allow only 18 sets.
+1セットに石けん2個とタオル1枚を使います。石けん49個、タオル30枚で最大何セットですか。/A set uses 2 soaps and 1 towel. What is the maximum from 49 soaps and 30 towels?|石けんは24セット分で、1個余ります。/The soaps make 24 sets with 1 left over.

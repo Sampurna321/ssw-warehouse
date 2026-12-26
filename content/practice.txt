@@ -1,0 +1,350 @@
+#1
+@|自家用倉庫/Private warehouse|営業倉庫/Commercial warehouse|水面倉庫/Water storage for timber
+服のメーカーが、自分の会社の服だけを置く倉庫を建てました。/A clothing maker builds a warehouse only for its own clothes.|他社の貨物を預かりません。/It stores nothing for other firms.
+いくつかの会社から商品を預かり、毎月料金をもらいます。/You store goods for several firms and charge monthly fees.|他人の貨物を有料で保管します。/It stores others’ goods for a fee.
+大きい丸太を水に浮かべて置きます。/You keep large logs floating on water.|木材を水面で保管する倉庫です。/Timber is stored on the water.
+@|C3級の冷蔵室/C3 chilled room|F1級の冷凍室/F1 freezer room|常温の部屋/Room-temperature area
+箱に「5℃で保管」と書いてあります。/The box says “store at 5°C”.|C3級は−2℃より高く、10℃以下です。/C3 is above −2°C up to 10°C.
+箱に「−18℃で保管」と書いてあります。/The box says “store at −18°C”.|ちょうど−18℃はF1級に入ります。/Exactly −18°C belongs to F1.
+箱に「温度管理は不要」と書いてあります。/The box says “no temperature control needed”.|特別な冷蔵は必要ありません。/No special cooling is needed.
+@|下の荷物を移す/Move the goods under it|床の強さを確認する/Check the floor strength|表示を見て人が乗れるか確認する/Read the sign to see if people may ride
+防火シャッターの下にパレットが置いてあります。/A pallet has been left under the fire shutter.|火事のときに閉まらなくなります。/The shutter could not close in a fire.
+とても重い機械を2階に置く予定です。/A very heavy machine will be placed on the second floor.|床耐荷重を超えてはいけません。/Never exceed the floor load capacity.
+初めて使うエレベーターで、荷物と一緒に上がりたいです。/You want to ride with goods in a lift you have never used.|人が乗れない設備もあります。/Some lifts must not carry people.
+=保管|貨物を預かって品質を守ること/Keeping goods and protecting their quality
+=荷役|貨物の積み降ろしや移動の作業/Loading, unloading and moving goods
+=営業倉庫|他人の貨物を有料で預かる倉庫/A warehouse that stores others’ goods for a fee
+=自家用倉庫|自分の会社の物だけを置く倉庫/A warehouse only for a firm’s own goods
+=冷蔵倉庫|10℃以下で貨物を置く倉庫/A warehouse kept at 10°C or below
+=危険品倉庫|燃えやすい物などを置く専用の倉庫/A dedicated warehouse for items such as flammables
+=床耐荷重|床が支えられる重さ/The weight a floor can support
+=トラックバース|トラックを付けて積み降ろしする場所/The place where trucks stop to load and unload
+=荷摺|壁に貨物が当たっても傷つかないようにする物/A guard that keeps cargo from damaging the wall
+=中二階|階と階の間に作った床/An extra floor level built between two floors
+=防火シャッター|火が広がるのを防ぐために閉まる設備/Equipment that closes to stop fire spreading
+=消火栓|ホースをつないで消火の水を出す設備/A water supply point for fire hoses
+#2
+@|ハンドリフト/Hand pallet truck|カゴ台車/Roll cage|コンベア/Conveyor
+平らな床で、パレット1枚を20 m先まで手で運びます。/You move one pallet 20 m by hand on a flat floor.|フォークをパレットに入れて少し上げます。/Insert the forks and lift slightly.
+小さい箱をたくさん、柵の中に積んで店に送ります。/You load many small boxes inside cage sides for a store.|柵が荷物の落下を防ぎます。/The sides stop goods falling out.
+同じ場所へ、一日中続けて箱を流します。/Boxes must flow to the same place all day.|ベルトやローラーで続けて運びます。/Belts or rollers keep items moving.
+@|リーファーコンテナ/Reefer container|ドライコンテナ/Dry container|鉄道コンテナ/Rail container
+冷凍の肉を船で輸出します。/You export frozen meat by ship.|温度を保つコンテナです。/It keeps the temperature.
+温度管理がいらない家具を船で輸出します。/You export furniture by ship with no temperature control.|一般の貨物に使います。/It is for general cargo.
+12フィートの箱を貨物列車に載せます。/You load a 12-foot box onto a freight train.|国内の鉄道でよく使う大きさです。/This size is common on Japanese railways.
+@|使わずに分ける/Set it aside unused|四方差しを選ぶ/Choose a four-way type|積載質量の表示を見る/Check the rated load
+パレットの板が割れ、釘が出ています。/A pallet has a split board and a raised nail.|荷が落ちたり、人がけがをしたりします。/The load could fall and people could be hurt.
+狭い場所で、横からもフォークを入れたいです。/In a tight space you want to insert forks from the side as well.|4方向から差し込めます。/It can be entered from four sides.
+このパレットに1 tの荷を載せてよいか知りたいです。/You want to know if this pallet can take a 1 t load.|表示された重さを超えません。/Do not exceed the marked weight.
+=カウンター式|後ろの重りで荷とバランスを取るフォークリフト/A forklift balanced by a rear weight
+=リーチ式|立って乗り、フォークが前に出るフォークリフト/A stand-up forklift whose forks reach forward
+=無人搬送車|運転者なしで荷を運ぶ車/A vehicle that carries goods without a driver
+=ソーター|商品を行き先ごとに分ける機械/A machine that sorts goods by destination
+=結束機|箱などをバンドでまとめる機械/A machine that fastens items with straps
+=検針機|商品に針が残っていないか調べる機械/A machine that looks for needles left in goods
+=台秤|台に載せて重さを量る道具/A scale with a platform for weighing
+=海上コンテナ|船で運ぶ大きな金属の箱/A large metal box carried by ship
+=荷台|トラックの荷物を載せる部分/The part of a truck that carries cargo
+=デバンニング|コンテナから貨物を出す作業/Taking cargo out of a container
+=シャーシ|コンテナを載せて引かれる車輪付きの台/A wheeled frame towed with a container on it
+=玉掛け|クレーンでつる荷にロープを掛ける作業/Attaching ropes to a load for a crane
+#3
+@|すぐに報告する/Report at once|場所を離す/Keep them apart|記録して戻す/Record it and return it
+段ボールに黒いカビを見つけました。/You find black mould on a carton.|他の貨物に広がる前に知らせます。/Tell someone before it spreads.
+コーヒー豆の隣に香水の箱があります。/A box of perfume is next to coffee beans.|においが移るのを防ぎます。/This stops the smell transferring.
+検査が終わり、指示どおりサンプルを元の場所に置きます。/The test is over and you are told to put the sample back.|数と日付を残します。/Note the quantity and date.
+@|寄託申込書/Deposit application|さし札/Stock card|出庫の指示書/Release instruction
+お客様が初めて貨物を預けたいと言っています。何を書いてもらいますか。/A customer wants to store goods for the first time. What do they fill in?|貨物の内容や数量を確認します。/It confirms the contents and quantity.
+棚の貨物の品名とロットを、その場で確認したいです。/You want to confirm the item and lot right at the shelf.|貨物のそばに付いています。/It is attached near the goods.
+運転者が来て「A社の荷を20箱ください」と言いました。何を確認しますか。/A driver asks for 20 of firm A’s boxes. What do you check?|口だけの依頼で貨物を渡しません。/Do not hand over goods on a spoken request alone.
+@|階段で避難する/Evacuate by the stairs|窓と扉の鍵を確認する/Check window and door locks|高い場所へ避難する/Evacuate to higher ground
+火災報知器が鳴り、3階から外に出ます。/The fire alarm rings and you leave from the third floor.|エレベーターは止まることがあります。/Lifts may stop.
+仕事が終わり、最後に倉庫を出ます。/Work is over and you are the last to leave.|盗難を防ぎます。/This prevents theft.
+大雨で近くの川の水があふれそうです。/Heavy rain may make the nearby river overflow.|ハザードマップで決めた場所に行きます。/Go to the place set on the hazard map.
+=寄託者|倉庫に貨物を預ける人/A person who leaves goods with a warehouse
+=寄託約款|貨物を預かる契約の決まり/The rules of a storage contract
+=保管料|貨物を置く期間に払うお金/Money paid for the time goods are stored
+=荷役料|貨物を動かす作業に払うお金/Money paid for moving goods
+=棚卸|実際の在庫を数えて帳簿と比べること/Counting stock and comparing it with records
+=さし札|品名や数量を書いて貨物に付ける札/A card on the goods showing item and quantity
+=守秘義務|仕事で知った情報を話さない決まり/The rule not to share information learned at work
+=滅却|いらない貨物を指示どおり処分すること/Disposing of unwanted goods as instructed
+=雨漏り|屋根から雨水が入ること/Rainwater coming in through the roof
+=停電|電気が止まること/The electricity going off
+=避難|危ない場所から安全な場所へ逃げること/Moving from danger to a safe place
+=品質管理|商品の状態が悪くならないように確認すること/Checking that goods stay in good condition
+#4
+@|ピッキングリスト/Picking list|送り状/Waybill|入庫指図票/Receiving instruction
+注文の商品を棚に取りに行きます。何を持っていきますか。/You go to the shelves to collect an order. What do you take?|集める物と場所が書いてあります。/It lists items and locations.
+箱を運送会社に渡します。箱に何を貼りますか。/You hand a box to the carrier. What do you stick on it?|届け先の住所が必要です。/The delivery address is needed.
+午後に届く貨物の数を朝に調べます。何を見ますか。/In the morning you check how much will arrive that afternoon. What do you read?|予定の品名と数を確認します。/It gives the planned items and quantities.
+@|2 m/2 m|0.2 m/0.2 m|20 m/20 m
+200 cmの棚があります。長さは何mですか。/A shelf is 200 cm long. How many metres is that?|100 cmが1 mです。/100 cm is 1 m.
+200 mmの箱があります。長さは何mですか。/A box is 200 mm long. How many metres is that?|1,000 mmが1 mです。/1,000 mm is 1 m.
+2,000 cmの通路があります。長さは何mですか。/An aisle is 2,000 cm long. How many metres is that?|2,000÷100＝20です。/2,000 ÷ 100 = 20.
+@|検数/Counting items|検貫/Actual weighing|切付/Recording the marked weight
+伝票の「30個」と実際の数を比べます。/You compare “30 items” on the slip with the actual number.|個数を調べます。/It checks the count.
+肉の箱を一つずつ量り、重さを書きます。/You weigh each box of meat and write it down.|実際の重さを調べます。/It checks the real weight.
+箱に印刷された重さを、量らずに書きます。/You copy the weight printed on the box without weighing.|表示された重さを使います。/It uses the marked weight.
+=保護具|体を守るために着ける物/Items worn to protect the body
+=入庫指図票|入ってくる貨物の予定を知らせる書類/A document giving the plan for incoming goods
+=送り状|荷物の届け先を書いた紙/A paper showing where a parcel goes
+=検品|商品と数が正しいか調べること/Checking that items and quantities are right
+=荷姿|箱や袋など、貨物の包み方の形/The packed form of goods, such as box or bag
+=面積|縦×横で計算する広さ/Size found by length × width
+=容積|縦×横×高さで計算する大きさ/Size found by length × width × height
+=湿度|空気の中の水分の割合/The amount of water in the air
+=助数詞|「枚」「台」など、数の後に付く言葉/A word after a number, such as mai or dai
+=検貫|貨物の重さを実際に量ること/Actually weighing the goods
+=口割れ|一つの荷物が分かれて届くこと/One shipment arriving in separate parts
+=合箱|違う商品を一つの箱に入れること/Putting different items in one box
+#5
+@|品名、数、外装を確認する/Check item, quantity and packaging|さし札を付ける/Attach the stock card|トラックを安全に誘導する/Guide the truck safely
+荷降ろしが終わりました。格納する前に何をしますか。/Unloading is finished. What do you do before putting goods away?|入庫検品の作業です。/This is the receiving inspection.
+棚に入れました。入庫の最後に何をしますか。/The goods are on the shelf. What finishes receiving?|後で見分けられるようにします。/They can then be identified later.
+車が到着しました。荷降ろしの前に何をしますか。/A truck arrives. What do you do before unloading?|死角に立たず、合図をします。/Signal without standing in the blind spot.
+@|シングルピッキング/Single-order picking|トータルピッキング/Total picking|フリーロケーション/Free location
+一人のお客様の5種類の商品を、一度に集めて終わります。/You collect one customer’s five items in one trip.|注文別に集めます。/Collect by order.
+100人が同じ本を注文しました。100冊を一度に取って後で分けます。/100 people ordered the same book. You take 100 at once and sort later.|まとめて集めると歩く距離が減ります。/Collecting together reduces walking.
+空いた棚に新しい商品を入れ、場所を端末に登録します。/You put new goods on an empty shelf and register it on the terminal.|空いている場所を使います。/It uses any open space.
+@|積み直す/Restack it|伝票ともう一度比べる/Compare with the slip again|別にして写真と記録を残す/Set it aside with photos and notes
+パレットの一番上に重い箱、下に軽い箱があります。/A pallet has heavy boxes on top and light ones below.|重い物は下に置きます。/Heavy items go at the bottom.
+運転者に渡す箱が、予定より1つ多いです。/There is one box more than planned for the driver.|違う行き先の箱が混ざった可能性があります。/A box for another destination may be mixed in.
+入庫した箱の角が破れています。/The corner of a received box is torn.|破損の状態を正しく伝えます。/Describe the damage accurately.
+=倉入れ|検品した貨物を指定の場所に入れること/Putting inspected goods in their assigned place
+=先入先出|先に入った物を先に出すこと/Releasing what came in first
+=固定ロケーション|商品ごとに決まった場所に置く方法/Keeping each item in its own set place
+=ピッキング|注文の商品を棚から集めること/Collecting ordered goods from shelves
+=仕分け|商品を行き先や種類で分けること/Separating goods by destination or type
+=積付け|パレットなどに貨物を積むこと/Loading goods onto a pallet
+=棒積み|どの段も同じ向きに積む方法/Stacking every layer in the same direction
+=交互積み|段ごとに向きを90度変える積み方/Stacking with each layer turned 90°
+=ピンホール積み|真ん中に穴ができる積み方/A stacking pattern with a hole in the middle
+=補充|足りなくなった棚に商品を足すこと/Adding goods to a shelf that is running low
+=引渡し|貨物と伝票を運転者に渡すこと/Giving goods and slips to the driver
+=損傷|貨物が壊れたり傷ついたりすること/Goods being broken or marked
+#6
+@|水濡れ注意/Keep dry|割れ物/Fragile|踏みつけ厳禁/Do not step on
+傘の印があります。雨の日の荷降ろしで気をつけることは？/You see an umbrella mark while unloading in the rain. What does it tell you?|屋根のある場所に早く移します。/Move it under a roof quickly.
+グラスの印があります。何に気をつけますか。/You see a glass mark. What does it tell you?|落とさず、強く置きません。/Do not drop it or set it down hard.
+足に斜めの線の印があります。何に気をつけますか。/You see a foot with a line through it. What does it tell you?|箱に乗って高い棚に手を伸ばしません。/Never stand on the box to reach a shelf.
+@|作業計画/Work plan|進捗管理/Progress control|作業完了/Job completion
+500個のセットを作る前に、人数と時間を決めます。/Before making 500 sets, you decide staff and time.|最初に全体を決めます。/Decide the whole job first.
+昼に250個できているか数えます。/At noon you count whether 250 are done.|予定と今の状態を比べます。/It compares the plan with now.
+500個できたので、残った箱を数え、道具を戻します。/With 500 done, you count spare boxes and return tools.|掃除と報告もします。/Cleaning and reporting are included.
+@|米の字貼り/Star taping|緩衝材を増やす/Add cushioning|カッターを使わない/Avoid using a cutter
+重い本を入れるので、箱の底を特に強くします。/You will pack heavy books and need a very strong base.|縦、横、斜めに貼ります。/Tape vertically, horizontally and diagonally.
+皿の箱を振ると音がします。/A box of plates rattles when shaken.|隙間があると割れやすくなります。/Gaps make breakage more likely.
+箱にカッター注意の印があります。/The box has a “do not cut” mark.|中の商品がすぐ下にあります。/The goods are just under the surface.
+=札付け|商品に値段などの札を付けること/Attaching a tag such as a price
+=詰め替え|商品を別の容器に入れ直すこと/Moving goods into another container
+=封入|説明書などを箱に入れること/Putting items such as leaflets in a box
+=緩衝材|商品を衝撃から守る材料/Material that protects goods from impact
+=開梱|届いた箱を開けて中身を出すこと/Opening a box and taking out the contents
+=返品再生|戻ってきた商品をまた売れるようにすること/Making returned goods ready to sell again
+=検針|針が残っていないか調べること/Checking that no needles remain
+=縫製|布を縫うこと/Sewing cloth
+=横積禁止|箱を横に倒して積んではいけないこと/A ban on laying boxes on their side
+=手かぎ禁止|フックを使ってはいけないこと/A ban on using hooks
+=火気厳禁|火を近づけてはいけないこと/A ban on bringing fire near
+=積段数制限|積んでよい段の数の決まり/The rule for how many layers may be stacked
+#7
+@|45分以上/At least 45 minutes|60分以上/At least 60 minutes|義務はない/Not required by law
+実働6時間30分の日です。必要な休憩は？/You work 6 hours 30 minutes. What break is required?|6時間を超えています。/It is over 6 hours.
+残業をして、実働10時間になりました。必要な休憩は？/With overtime you work 10 hours. What break is required?|8時間を超えています。/It is over 8 hours.
+実働4時間のパートです。法律の休憩は？/You work a 4-hour shift. What break does the law require?|6時間を超えていません。/It is not over 6 hours.
+@|作業を止めて涼しい場所へ行く/Stop and go somewhere cool|119番に電話する/Call 119|のどが渇く前に飲む/Drink before you are thirsty
+暑い中で頭が痛くなり、吐き気がします。/In the heat you get a headache and feel sick.|周りの人にも伝えます。/Tell the people around you.
+暑い所で倒れた人が、呼んでも答えません。/Someone collapsed in the heat and does not answer.|すぐに助けを呼びます。/Get help immediately.
+今日は35℃の予報です。体調は良いです。/The forecast is 35°C and you feel well.|早めの水分補給で予防します。/Early hydration prevents illness.
+@|転倒/Same-level fall|墜落/Fall from height|挟まれ/Caught between objects
+床の油で滑って転びました。/You slipped on oil and fell.|同じ高さで倒れました。/You fell on the same level.
+荷台の上から地面に落ちました。/You fell from a truck bed to the ground.|高い所から落ちました。/You fell from a height.
+扉と箱の間に指が入りました。/Your finger went between a door and a box.|物の間に体が入りました。/Part of the body was trapped.
+=労働時間|会社で働く長さ。法律に上限がある/How long you work, which the law limits
+=休憩|仕事の途中で休むこと/Resting partway through work
+=労働災害|仕事が原因のけがや病気/Injury or illness caused by work
+=熱中症|暑さで体の調子が悪くなること/Becoming ill because of heat
+=応急処置|病院に行く前にする手当て/Treatment given before going to hospital
+=実働|休憩を引いた本当に働いた時間/Actual time worked without breaks
+=転倒|同じ高さの場所で転ぶこと/Falling on the same level
+=墜落|高い所から落ちること/Falling from a high place
+=吐き気|食べた物を出したくなる感じ/The feeling that you may vomit
+=水分補給|水やお茶を飲んで体に入れること/Taking in water or tea
+#8
+@|一時停止して左右を見る/Stop and look both ways|別の道を通る/Take another route|運転者と目を合わせる/Make eye contact with the driver
+歩いて倉庫の交差点に来ました。まず何をしますか。/You walk up to a crossing in the warehouse. What comes first?|車両は急に止まれません。/Vehicles cannot stop suddenly.
+通路に「立入禁止」のロープがあります。/A rope marked “no entry” crosses the aisle.|急いでいても入りません。/Do not enter even in a hurry.
+止まったフォークリフトの前を横切る前に確認します。/Before crossing in front of a stopped forklift, you check.|気づいてもらえたか確認します。/Make sure you have been seen.
+@|二人で運ぶ/Carry it with a partner|膝を曲げて持つ/Lift with bent knees|足の向きを変えて回る/Turn by moving your feet
+40 kgの大きい箱を、機械なしで運ぶ必要があります。/You must move a large 40 kg box without a machine.|一人で無理をしません。/Do not strain alone.
+床の軽い箱を持ち上げます。/You lift a light box from the floor.|腰だけを曲げません。/Do not bend only at the waist.
+箱を持ったまま右の棚に置きます。/Holding a box, you place it on a shelf to your right.|腰をねじりません。/Do not twist your back.
+@|手を入れずに止める/Stop it, hands out|安全靴/Safety shoes|荷を減らす/Reduce the load
+動いているコンベアに小さい札が落ちました。/A small tag fell onto a running conveyor.|手が巻き込まれる危険があります。/Your hand could be pulled in.
+重い部品を足の近くで扱います。何を着けますか。/You handle heavy parts near your feet. What do you wear?|落ちた物から足を守ります。/They protect feet from falling items.
+カゴ台車に高く積みすぎて、ふらふらします。/The roll cage is stacked too high and wobbles.|低く、同じ重さになるように積みます。/Stack low and evenly.
+=安全帽|頭を守るためにかぶる硬い帽子/A hard hat that protects the head
+=安全通路|歩く人のために決められた道/The marked way for people on foot
+=立入禁止|その場所に入ってはいけないこと/A ban on entering a place
+=巻き込まれ|動く機械に服や手が引っぱられる事故/Clothes or hands being pulled into a machine
+=安全靴|つま先を守る硬い靴/Hard shoes that protect the toes
+=死角|運転者から見えない場所/An area the driver cannot see
+=障害物|通るときに邪魔になる物/Something that blocks the way
+=交差点|道と道が交わる場所/A place where routes cross
+=腰痛予防|腰が痛くならないようにすること/Preventing back pain
+=挟まれ|物と物の間に体が入る事故/Being trapped between two things
+#9
+@|整理/Sort out|整頓/Set in order|清掃/Cleaning
+1年使っていない壊れた台車を捨てます。/You discard a broken trolley unused for a year.|不要な物を取り除きます。/It removes what is unneeded.
+テープ台の置き場所に線を引き、名前を書きます。/You outline and label the place for the tape dispenser.|必要な物をすぐ使えるようにします。/Useful items are ready at once.
+作業台の下のほこりを取ります。/You remove dust under the worktable.|汚れを取ります。/It removes dirt.
+@|火から離す/Keep it away from fire|吸い込まず、触らない/Do not breathe in or touch|倒れないように固定する/Secure it from falling
+炎の印の缶を置く場所を決めます。/You choose where to put a can with a flame symbol.|引火する危険があります。/It could catch fire.
+ドクロの印の袋が少し破れています。/A bag with a skull symbol is slightly torn.|少しの量でも命に危険があります。/Even a little could be fatal.
+高圧ガスのボンベを立てて置きます。/You stand a high-pressure gas cylinder upright.|倒れると弁が壊れてガスが出ます。/If it falls, the valve may break and leak.
+@|荷崩れするかもしれない/The load may collapse|足をひかれるかもしれない/A foot may be run over|滑って転ぶかもしれない/Someone may slip
+KYTの絵で、パレットの箱が斜めです。危険は何ですか。/In the training picture the boxes lean. What is the danger?|下にいる人に当たります。/They could hit someone below.
+KYTの絵で、カゴ台車を引く人が後ろ向きです。危険は何ですか。/In the picture someone pulls a roll cage walking backwards. What is the danger?|車輪が自分の足に来ます。/The wheels come toward their own feet.
+KYTの絵で、床に水があります。危険は何ですか。/In the picture there is water on the floor. What is the danger?|先に水をふき取ります。/Wipe the water up first.
+=危険予知訓練|絵などを見て危険を先に見つける練習/Practice in finding dangers in advance
+=整理|いらない物を取り除くこと/Removing what is not needed
+=整頓|使う物の場所を決めて置くこと/Giving useful things a set place
+=清潔|きれいな状態を続けること/Continuing to keep things clean
+=しつけ|決めたことを守る習慣を作ること/Building the habit of following rules
+=指差呼称|指を差して声を出す確認/Checking by pointing and speaking aloud
+=酸化性|他の物を燃えやすくする性質/The property of making other things burn more
+=腐食性|皮膚や金属を傷める性質/The property of damaging skin and metal
+=急性毒性|少しの量ですぐ体に害が出る性質/Harming the body quickly in small amounts
+=高圧ガス|強い力で容器に入れた気体/Gas held in a container under strong force
+#10
+@|技能講習を修了した人/Someone with the skills course|特別教育を受けた人/Someone with special education|誰も乗せない/Nobody may ride
+最大荷重1.5 tの車両で5 kgの箱を運びます。最低限、誰が運転できますか。/A 1.5 t truck will carry a 5 kg box. Who can drive at minimum?|1 t以上の車両です。/The truck is rated 1 t or more.
+最大荷重0.8 tの車両を使います。最低限、誰が運転できますか。/You will use a 0.8 t truck. Who can drive at minimum?|1 t未満の車両です。/The truck is rated below 1 t.
+運転者のほかに、横に人が乗りたいと言っています。/Another person wants to ride beside the driver.|落ちたり挟まれたりします。/They could fall or be crushed.
+@|使用を中止する/Stop using it|減速する/Slow down|誘導者を付ける/Use a guide
+始業前点検で警音器が鳴りません。/The horn does not work at the pre-start check.|直るまで使いません。/Do not use it until repaired.
+床の継ぎ目の上を通ります。/You will cross a floor joint.|荷が揺れて落ちるのを防ぎます。/This stops the load shaking off.
+荷が大きく、前も後ろもよく見えません。/The load is big and both views are poor.|安全な場所から合図をしてもらいます。/Someone signals from a safe position.
+@|5～10 cm/5–10 cm|15～20 cm/15–20 cm|0 cm（地面）/0 cm, on the ground
+荷を持ち上げて、最初に安定を見る高さは？/At what height do you first check stability after lifting?|少し上げて傾きを確認します。/Lift a little and look for tilting.
+荷を載せて走るとき、パレットの高さの目安は？/What is the usual pallet height while travelling loaded?|低くして倒れにくくします。/Low travel keeps the truck stable.
+駐車して降りるとき、フォークの高さは？/How high should the forks be when you park and leave?|完全に下げます。/Lower them completely.
+=最大荷重|車両が持ち上げられる一番重い重さ/The heaviest weight a truck can lift
+=始業前点検|仕事を始める前の機械の確認/Checking a machine before work starts
+=後進|車両を後ろに進めること/Driving a vehicle backwards
+=技能講習|1 t以上のフォークリフト運転に必要な講習/The course needed for forklifts of 1 t or more
+=特別教育|1 t未満のフォークリフト運転に必要な教育/The training needed for forklifts under 1 t
+=急旋回|急に向きを変えて曲がること/Turning suddenly
+=警音器|音で周りに知らせる装置/A device that warns with sound
+=制限速度|これ以上速く走ってはいけない速さ/The fastest speed allowed
+=減速|速さを落とすこと/Reducing speed
+=差し込み|フォークをパレットに入れること/Putting the forks into a pallet
+#11
+@|ラッシング/Lashing|はい付け/Stacking cargo|輪止め/Wheel chocks
+コンテナの中の機械が動かないように、ベルトで固定します。/You strap a machine inside a container so it cannot move.|輸送中の荷崩れを防ぎます。/It prevents shifting in transit.
+袋の貨物を倉庫の床に高く積み上げます。/You stack bagged cargo high on the warehouse floor.|高さと床の強さを確認します。/Check height and floor strength.
+止めたトラックのタイヤの前後に三角の物を置きます。/You put wedges in front of and behind a parked truck’s tyre.|車が動くのを防ぎます。/They stop the vehicle moving.
+@|パレットごと運ぶ/Carry it on its pallet|専用の器具を使う/Use the proper attachment|積む高さを下げる/Lower the stack
+フレコンをフォークリフトで動かします。原則は？/You move a bulk bag by forklift. What is the basic rule?|フォークに袋を直接掛けません。/Do not hang it directly on the forks.
+6 mの長いパイプを運びます。/You carry 6 m long pipes.|長い物は回るときに揺れます。/Long items swing when turning.
+空のパレットを35枚重ねようとしています。/You are about to stack 35 empty pallets.|教本では30枚以上重ねません。/The textbook forbids 30 or more.
+@|駐車ブレーキを掛ける/Apply the parking brake|キーを抜く/Remove the key|別の場所に止める/Park somewhere else
+フォークを降ろした後、エンジンを止める前にすることは？/After lowering the forks, what comes before stopping the engine?|車両が動かないようにします。/It keeps the truck still.
+エンジンを止めた後、輪止めの前にすることは？/After stopping the engine, what comes before the chocks?|他の人が勝手に使うのを防ぎます。/It stops others using it.
+止めようとした所が非常口の前です。/The place you want to park is in front of an emergency exit.|避難の道をふさぎません。/Do not block the escape route.
+=積み降ろし|荷を車などに載せたり下ろしたりすること/Putting cargo on and taking it off
+=はい付け|荷を決まった形に高く積むこと/Stacking cargo high in a set form
+=駐車|車両を止めて離れること/Stopping a vehicle and leaving it
+=フレコン|粉などを入れる大きな丈夫な袋/A large strong bag for powders
+=荷崩れ|積んだ荷が倒れたり落ちたりすること/Stacked cargo falling or tipping
+=非常停止装置|危険なときに機械をすぐ止める物/A device that stops a machine at once
+=輪止め|タイヤが動かないように置く物/A block that stops a wheel moving
+=長尺物|パイプなどの長い荷/Long cargo such as pipes
+=指揮者|作業の合図や指示を出す人/The person who directs the work
+=つり荷|クレーンなどでつり上げた荷/A load hanging from a crane
+#12
+@|切り上げる/Round up|切り捨てる/Round down|そのまま足す/Simply add
+箱を全部載せるパレットの枚数を計算したら、4.2でした。/You calculate the pallets needed for all boxes and get 4.2.|4枚では全部載りません。/Four pallets cannot hold everything.
+重さの上限まで載せる箱の数を計算したら、16.7でした。/You calculate how many boxes fit the weight limit and get 16.7.|17箱では重すぎます。/17 boxes would be too heavy.
+作業40分と休憩10分で、合計の時間を出します。/You find the total for 40 minutes’ work and a 10-minute break.|40＋10＝50分です。/40 + 10 = 50 minutes.
+@|60箱/60 boxes|72箱/72 boxes|80箱/80 boxes
+1段に縦5箱、横4箱を置き、3段積みます。/You place 5 by 4 boxes per layer, 3 layers high.|5×4×3＝60です。/5 × 4 × 3 = 60.
+1段に縦3箱、横6箱を置き、4段積みます。/You place 3 by 6 boxes per layer, 4 layers high.|3×6×4＝72です。/3 × 6 × 4 = 72.
+1段に縦4箱、横4箱を置き、5段積みます。/You place 4 by 4 boxes per layer, 5 layers high.|4×4×5＝80です。/4 × 4 × 5 = 80.
+@|210個/210 pieces|190個/190 pieces|170個/170 pieces
+前日の在庫200個、入庫60個、出庫50個です。残りは？/Yesterday’s stock was 200, with 60 in and 50 out. What remains?|200＋60−50＝210です。/200 + 60 − 50 = 210.
+前日の在庫240個、入庫0個、出庫50個です。残りは？/Yesterday’s stock was 240, with 0 in and 50 out. What remains?|240−50＝190です。/240 − 50 = 190.
+前日の在庫100個、入庫90個、出庫20個です。残りは？/Yesterday’s stock was 100, with 90 in and 20 out. What remains?|100＋90−20＝170です。/100 + 90 − 20 = 170.
+=在庫数量|今、倉庫にある商品の数/The number of goods now in the warehouse
+=重量制限|これより重くしてはいけない決まり/The rule for the heaviest weight allowed
+=必要人数|仕事を終えるために要る人の数/The number of people a job needs
+=以上|その数と、それより大きい数/That number and anything larger
+=以下|その数と、それより小さい数/That number and anything smaller
+=未満|その数を入れず、それより小さい数/Smaller than that number, not including it
+=最低|一番少ない数や低い程度/The smallest number or degree
+=最大|一番大きい数や量/The largest number or amount
+=適切|その場面によく合っていること/Well suited to the situation
+=直ちに|待たないで、すぐに/At once, without waiting
+#13
+@|報告/Report|連絡/Inform|相談/Consult
+言われた仕事が終わったので、結果を責任者に伝えます。/You finish the assigned job and tell the supervisor the result.|仕事の結果や途中の状態を伝えます。/It passes on results or progress.
+明日の集合時間が変わったことを、同じ班の全員に知らせます。/You let the whole team know tomorrow’s start time changed.|必要な情報を関係者に知らせます。/It shares facts with those concerned.
+どちらの方法がよいか分からないので、先輩の意見を聞きます。/You are unsure which method is better and ask a senior’s opinion.|迷ったときに意見を聞きます。/It asks for advice when unsure.
+@|誤出荷/Wrong shipment|数量不足/Quantity shortage|破損/Breakage
+A店に送る商品がB店に届きました。何の問題ですか。/Goods for store A arrived at store B. What is the problem?|行き先のラベルを確認していませんでした。/The destination label was not checked.
+10個の注文に8個しか入っていませんでした。何の問題ですか。/An order for 10 contained only 8. What is the problem?|箱を閉じる前に数を確認します。/Check the count before closing the box.
+届いたコップにひびが入っていました。何の問題ですか。/A delivered cup had a crack. What is the problem?|緩衝材が足りなかった可能性があります。/There may have been too little cushioning.
+@|もう一度言ってください/Please say it again|確認します、12箱ですね/Let me confirm, 12 boxes|終わりました、次は何をしますか/I have finished. What is next?
+指示が速くて、全然聞き取れませんでした。何と言いますか。/The instruction was too fast to catch at all. What do you say?|分からないまま始めません。/Do not start without understanding.
+指示は聞こえましたが、数が合っているか心配です。何と言いますか。/You heard the instruction but worry about the number. What do you say?|数字は声に出して確かめます。/Say numbers aloud to check.
+頼まれた仕事が予定より早く終わりました。何と言いますか。/You finish the assigned job early. What do you say?|完了を報告して次の指示を受けます。/Report completion and get the next instruction.
+@|いつ、どこで起きたか/When and where it happened|何がいくつ足りないか/What is missing and how many|誰がどこをけがしたか/Who is hurt and where
+フォークリフトが棚にぶつかりました。人は無事です。場所を探せるように何を伝えますか。/A forklift hit a rack and nobody is hurt. What helps others find the spot?|時間と場所を正しく伝えます。/Give the time and place accurately.
+棚卸で帳簿と数が合いません。何を伝えますか。/Stock does not match the records. What do you tell them?|品番と差の数が必要です。/The item code and difference are needed.
+同僚が転んで動けません。救護のために何を伝えますか。/A colleague fell and cannot move. What do rescuers need to know?|けがの状態で対応が変わります。/The response depends on the injury.
+@|他の箱も確認する/Check the other boxes too|確認表を作る/Make a checklist|担当者に任せる/Leave it to qualified staff
+同じロットの箱で不良品が一つ見つかりました。/One defective item is found in a lot.|同じ問題が広がっている可能性があります。/The same fault may be more widespread.
+同じ確認忘れが今月3回ありました。/The same check was forgotten three times this month.|忘れない仕組みで防ぎます。/A system helps prevent forgetting.
+機械の中の電気の線が切れています。/An electric wire inside a machine is broken.|資格のない人は直しません。/Unqualified people must not repair it.
+=報告|仕事の結果や問題を責任者に伝えること/Telling the supervisor results or problems
+=連絡|必要な情報を関係する人に知らせること/Sharing needed facts with those concerned
+=相談|困ったときに意見を聞くこと/Asking for advice when in trouble
+=誤出荷|違う商品や違う場所に送ること/Sending the wrong item or to the wrong place
+=破損|物が壊れること/Something being broken
+=復唱|聞いたことを同じ言葉で言って確かめること/Repeating what you heard to confirm it
+=原因|問題が起きた理由/The reason a problem happened
+=再発防止|同じ問題が二度と起きないようにすること/Stopping the same problem happening again
+=引継ぎ|次の人に仕事の内容を伝えること/Passing work details to the next person
+=優先順位|先にする仕事を決めた順番/The order that decides which job comes first
+#14
+@|運ぶ前に点検する/Inspect before moving|止まって人を待つ/Stop and wait for the person|荷を一度下ろす/Set the load down first
+朝、フォークリフトに初めて乗ります。/You use the forklift for the first time that morning.|ブレーキや油を確認します。/Check the brakes and fluids.
+走行中、前を歩く人が見えました。/While driving you see someone walking ahead.|歩く人の安全を優先します。/Pedestrian safety comes first.
+持ち上げた荷が左に傾いています。/The lifted load tilts to the left.|フォークの位置を直してからやり直します。/Correct the forks, then try again.
+@|A社の6月の商品/Firm A’s June stock|A社の7月の商品/Firm A’s July stock|B社の商品/Firm B’s stock
+A社の先入先出です。6月と7月に入庫した物があります。先に出すのは？/Firm A uses FIFO, with stock from June and July. Which goes first?|先に入った物から出します。/The earlier arrival goes first.
+A社の指示書に「7月入庫のロット」と書いてあります。出すのは？/Firm A’s order says “lot received in July”. Which do you release?|指定があるので指示に従います。/The instruction sets the lot.
+指示書の寄託者はB社です。出すのは？/The depositor on the order is firm B. Which do you release?|寄託者を最初に確認します。/Check the depositor first.
+@|人の救助と通報/Rescue and emergency call|人を遠ざけること/Keeping people away|記録と報告/Recording and reporting
+棚が倒れ、人が下にいます。安全を確かめた後、優先することは？/A rack fell on someone. Once it is safe, what has priority?|物よりも人の命が先です。/Life comes before property.
+棚が大きく傾いています。けが人はいません。優先することは？/A rack leans badly and nobody is hurt. What has priority?|倒れる前に周りを空けます。/Clear the area before it falls.
+棚に小さい傷があります。倒れる危険はないと確認されました。次は？/A rack has a small mark and was confirmed safe. What next?|後の点検に役立ちます。/It helps later inspections.
+@|2人/2 people|3人/3 people|5人/5 people
+1人が1時間に50箱運びます。1時間で100箱です。最低何人ですか。/One person moves 50 boxes per hour. What is the minimum for 100 in 1 hour?|100÷50＝2です。/100 ÷ 50 = 2.
+1人が1時間に40箱運びます。1時間で110箱です。最低何人ですか。/One person moves 40 boxes per hour. What is the minimum for 110 in 1 hour?|2人では80箱で足りません。/Two people move only 80.
+1人が1時間に20箱運びます。1時間で100箱です。最低何人ですか。/One person moves 20 boxes per hour. What is the minimum for 100 in 1 hour?|100÷20＝5です。/100 ÷ 20 = 5.
+@|見本/Sample|伝票/Slip|端末/Terminal
+ラベルを貼る位置を確かめます。何を見ますか。/You confirm where the label goes. What do you look at?|完成した形が分かります。/It shows the finished form.
+行き先と個数を確かめます。何を見ますか。/You confirm destination and quantity. What do you look at?|現物と一つずつ比べます。/Compare it with the goods one by one.
+バーコードを読んで今の在庫数を調べます。何を使いますか。/You scan a barcode to find the current stock. What do you use?|最新の在庫データが見られます。/It shows the latest stock data.
+=現物|目の前にある実際の商品/The actual goods in front of you
+=伝票|品名や数量を書いた取引の紙/A business slip listing items and quantities
+=見本|正しい形を示すための品/An item that shows the correct form
+=端末|データを読んだり入れたりする機器/A device for reading and entering data
+=責任者|仕事をまとめ、判断する人/The person who manages and decides
+=手順|仕事をする正しい順番/The correct order for doing a job
+=許可|してもよいと認めること/Approval to do something
+=納期|商品を届ける約束の日/The date goods must be delivered
+=残数|作業の後に残っている数/The number left after work
+=合図|手や声で相手に知らせること/Telling someone by hand or voice

@@ -1,0 +1,40 @@
+@6|水濡れ注意/Keep dry|上方向/This way up|割れ物注意/Fragile
+傘の絵のケアマークの意味は？/What does the umbrella care mark mean?|雨や水から守ります。/Protect it from rain and water.
+上向きの矢印が2本あるケアマークの意味は？/What do two upward arrows mean?|矢印を上にして置きます。/Keep the arrows pointing up.
+グラスの絵のケアマークの意味は？/What does the glass care mark mean?|落としたり強く当てたりしません。/Do not drop or strike it.
+@6|手かぎ禁止/No hooks|踏みつけ厳禁/Do not step|火気厳禁/No flames
+袋に穴があくので、フックを使ってはいけない印は？/Which mark forbids hooks because they could pierce the bag?|手かぎを貨物に掛けてはいけません。/Never put a hand hook into the goods.
+足の絵に斜めの線がある印は？/Which mark shows a foot with a line through it?|箱の上に乗ってはいけません。/Do not stand on the box.
+火の絵に斜めの線がある印は？/Which mark shows a flame with a line through it?|火や火花を近づけません。/Keep fire and sparks away.
+@6|直射日光を避ける/Keep away from sunlight|カッター注意/Do not cut with a knife|取扱注意/Handle with care
+太陽の光で色や品質が変わる商品に付く印は？/Which mark goes on goods that sunlight could spoil?|日の当たらない場所に置きます。/Keep them out of the sun.
+箱のすぐ下に商品があり、刃物で傷が付くことを示す印は？/Which mark warns that a blade could damage goods just under the box?|刃物を使わずに開けます。/Open it without a blade.
+両手で箱を支える絵の印は？/Which mark shows two hands holding a box?|丁寧に扱います。/Handle the item gently.
+@6|合計4段まで積む/Stack up to 4 layers in total|合計6段まで積む/Stack up to 6 layers in total|積み重ねない/Do not stack
+箱に「4」の積段数制限があります。どうしますか。/A carton has a stacking limit of 4. What do you do?|一番下の段も数えます。/Count the bottom layer too.
+箱に「6」の積段数制限があります。どうしますか。/A carton has a stacking limit of 6. What do you do?|下の箱がつぶれるのを防ぎます。/This prevents the lower cartons from being crushed.
+「上積み禁止」の表示があります。どうしますか。/The label says “no stacking on top”. What do you do?|上に何も載せてはいけません。/Nothing may go on top.
+@4|1,000 mm/1,000 mm|100 mm/100 mm|10,000 mm/10,000 mm
+1 mは何mmですか。/How many millimetres are in 1 m?|1 mは100 cmで、1 cmは10 mmです。/1 m is 100 cm and 1 cm is 10 mm.
+10 cmは何mmですか。/How many millimetres are in 10 cm?|10×10＝100です。/10 × 10 = 100.
+10 mは何mmですか。/How many millimetres are in 10 m?|10×1,000＝10,000です。/10 × 1,000 = 10,000.
+@4|約2.54 cm/About 2.54 cm|約30.48 cm/About 30.48 cm|約91.44 cm/About 91.44 cm
+1インチは何cmですか。/How many centimetres are in 1 inch?|12インチで1フィートです。/Twelve inches make one foot.
+1フィートは何cmですか。/How many centimetres are in 1 foot?|2.54×12＝30.48です。/2.54 × 12 = 30.48.
+3フィートは何cmですか。/How many centimetres are in 3 feet?|30.48×3＝91.44です。/30.48 × 3 = 91.44.
+@4|約3.3 ㎡/About 3.3 m²|約1.8 L/About 1.8 L|約3.75 kg/About 3.75 kg
+倉庫の広さで使う「1坪」はどれぐらいですか。/How large is one tsubo of warehouse floor?|坪は面積の単位です。/Tsubo is a unit of area.
+酒やしょう油で使う「1升」はどれぐらいですか。/How much is one shō of sake or soy sauce?|升は容積の単位です。/Shō is a unit of volume.
+昔の重さの単位「1貫」はどれぐらいですか。/How heavy is one kan, a traditional unit?|貫は重さの単位です。/Kan is a unit of weight.
+@4|枚/Mai, for flat things|台/Dai, for vehicles and machines|本/Hon, for long thin things
+「パレット3＿＿」に入る言葉は？/Which counter completes “3 __ of pallets”?|平らな物を数えます。/It counts flat things.
+「トラック2＿＿」に入る言葉は？/Which counter completes “2 __ of trucks”?|車や機械を数えます。/It counts vehicles and machines.
+「鉄の棒5＿＿」に入る言葉は？/Which counter completes “5 __ of steel rods”?|細長い物を数えます。/It counts long, thin things.
+@4|ピース/Piece|ボール/Inner box|ケース/Case
+商品一つ一つをばらで数えるときの単位は？/Which unit counts each single item loose?|一番小さい単位です。/It is the smallest unit.
+12個ずつまとめた小さい内箱の単位は？/Which unit is a small inner box holding 12 items?|ピースをまとめた中間の単位です。/It groups pieces and sits between the two others.
+小さい内箱をいくつか入れた外側の段ボール箱は？/Which unit is the outer carton holding several inner boxes?|運ぶときによく使う大きい単位です。/This larger unit is common in transport.
+@4|フレコンバッグ/Flexible bulk bag|ドラム缶/Steel drum|折りたたみコンテナ/Folding container
+粉や粒を約1 t入れられる、つりベルトの付いた大きな袋は？/Which large bag with lifting loops holds about 1 t of powder or grain?|正式にはフレキシブルコンテナといいます。/Its full name is flexible intermediate bulk container.
+油などの液体を入れる約200 Lの金属の円筒は？/Which metal cylinder of about 200 L holds liquids such as oil?|転がるので、置き方に注意します。/It can roll, so place it carefully.
+使わないとき小さくたたみ、何度も使えるプラスチックの箱は？/Which plastic box folds flat and is used many times?|空のときに場所を取りません。/It takes little space when empty.

@@ -1,0 +1,40 @@
+@7|45分以上/At least 45 minutes|60分以上/At least 60 minutes|法律上の休憩の義務はない/No break is legally required
+実際に7時間働きます。必要な休憩は？/You work 7 actual hours. What break is required?|6時間を超え8時間までは45分以上です。/Over 6 and up to 8 hours requires 45 minutes.
+実際に9時間働きます。必要な休憩は？/You work 9 actual hours. What break is required?|8時間を超えると60分以上です。/Over 8 hours requires 60 minutes.
+実際に5時間働きます。休憩の決まりは？/You work 5 actual hours. What is the break rule?|6時間を超えない場合、法律上の義務はありません。/The legal requirement starts when work exceeds 6 hours.
+@7|8時間/8 hours|40時間/40 hours|6時間30分/6 hours 30 minutes
+法律で決められた1日の労働時間の原則は？/What is the standard legal limit for one day’s work?|休憩を除いた時間です。/Breaks are not included.
+法律で決められた1週間の労働時間の原則は？/What is the standard legal limit for one week’s work?|1日8時間で5日働くと同じ時間です。/Five days of 8 hours gives the same total.
+10時から17時30分まで会社にいて、休憩は1時間です。実働は？/You are at work 10:00 to 17:30 with a 1-hour break. How long do you work?|7時間30分から1時間を引きます。/Subtract 1 hour from 7 hours 30 minutes.
+@7|転倒/Fall on the same level|墜落/Fall from height|挟まれ/Being caught between objects
+濡れた床で滑り、その場で転びました。どの事故ですか。/Someone slips on a wet floor and falls. Which accident is it?|同じ高さの場所で倒れる事故です。/The fall happens on the same level.
+脚立の上から床に落ちました。どの事故ですか。/Someone falls from a stepladder to the floor. Which accident is it?|高い場所から落ちる事故です。/The person falls from a height.
+カゴ台車と壁の間に手が入りました。どの事故ですか。/A hand is trapped between a roll cage and a wall. Which accident is it?|物と物の間に体が入る事故です。/Part of the body is trapped between objects.
+@4|安全帽/Safety helmet|安全靴/Safety shoes|安全ベスト/High-visibility vest
+上から物が落ちるとき、頭を守る物は？/What protects your head from falling objects?|あごひもをしっかり締めます。/Fasten the chin strap firmly.
+重い箱が足に落ちるとき、つま先を守る物は？/What protects your toes from a heavy box?|つま先に硬い部分があります。/The toes have a hard cap.
+運転者から人を見つけやすくする、明るい色の服は？/Which bright garment helps drivers notice people?|暗い場所では反射材も役に立ちます。/Reflective strips help in dark places.
+@4|耐寒服/Cold-protection clothing|保護メガネ/Safety goggles|防じんマスク/Dust mask
+−20℃の冷凍倉庫で体を守る物は？/What protects your body in a −20°C freezer warehouse?|手袋や帽子も専用の物を使います。/Use suitable gloves and headwear as well.
+薬品や破片が目に入るのを防ぐ物は？/What keeps chemicals or fragments out of your eyes?|顔に合う物を隙間なく着けます。/Wear a pair that fits closely.
+粉やほこりを吸うのを防ぐ物は？/What helps you avoid breathing in powder and dust?|鼻と口に合わせて着けます。/Fit it over your nose and mouth.
+@7|熱中症/Heat illness|腰痛/Back pain|凍傷/Frostbite
+暑い倉庫でめまいや頭痛、吐き気が起きます。何の可能性がありますか。/Dizziness, headache and nausea start in a hot warehouse. What could it be?|すぐ作業を止め、涼しい場所に移ります。/Stop at once and move somewhere cool.
+重い箱を腰だけで持ち上げる作業を続けると、起きやすいのは？/What is likely if you keep lifting heavy boxes with only your back?|膝を曲げ、脚の力で持ち上げます。/Bend your knees and lift with your legs.
+冷凍倉庫で冷たい金属を素手で触ると、起きやすいのは？/What can happen if you touch cold metal with bare hands in a freezer?|専用の手袋を使います。/Wear the proper gloves.
+@7|水分と塩分をこまめに取る/Take water and salt often|手をよく洗う/Wash your hands well|準備運動をする/Do warm-up exercises
+暑い日の作業で熱中症を防ぐ方法は？/How do you prevent heat illness on a hot day?|のどが渇く前に飲みます。/Drink before you feel thirsty.
+トイレの後や食事の前にする感染予防は？/Which infection prevention do you do after the toilet and before meals?|石けんを使い、指の間も洗います。/Use soap and clean between your fingers.
+仕事の前に体を動かしやすくし、けがを防ぐ方法は？/What helps your body move well and prevents injury before work?|腰や脚などをゆっくり動かします。/Move your back and legs slowly.
+@7|責任者に伝えて休む/Tell the supervisor and rest|119番に電話する/Call 119|傷を洗い、手当てをする/Wash the wound and treat it
+朝から38℃の熱があります。どうしますか。/You have a 38°C fever in the morning. What do you do?|無理に働くと事故や感染につながります。/Working while ill can cause accidents and spread infection.
+倒れた同僚に声をかけても返事がありません。どうしますか。/A collapsed colleague does not respond. What do you do?|周囲の人を呼び、AEDも頼みます。/Call others and ask for an AED too.
+段ボールで指を少し切りました。意識も動きも普通です。まずどうしますか。/You have a small cut from cardboard and feel normal. What comes first?|小さなけがでも報告します。/Report even a small injury.
+@8|膝を曲げて持ち上げる/Bend your knees to lift|二人で声を合わせて運ぶ/Carry it in pairs with a call|台車を使う/Use a trolley
+床にある10 kgの箱を持つ正しい姿勢は？/How should you lift a 10 kg box from the floor?|荷を体に近づけ、背中を丸めません。/Keep the load close and your back from rounding.
+一人では持ちにくい長い荷を、手で運ぶ方法は？/How do you hand-carry a long load that is awkward for one person?|始める前に動く方向を決めます。/Agree on the direction before you start.
+軽い箱がたくさんあり、30 m先まで運びます。楽で安全な方法は？/You must move many light boxes 30 m. What is easy and safe?|何度も手で運ぶより体の負担が減ります。/It strains your body less than many trips by hand.
+@7|定期健康診断/Regular health check|安全衛生教育/Safety and health training|ストレスチェック/Stress check
+会社が年に一度など決まった時期に、体の状態を調べることは？/What checks workers’ physical condition at set times, such as yearly?|病気を早く見つけるために受けます。/It helps find illness early.
+新しい人に、危険や保護具の使い方を教えることは？/What teaches new staff about dangers and protective equipment?|作業を始める前に受けます。/Take it before starting the work.
+質問に答えて、心の疲れに気づくための検査は？/Which questionnaire helps you notice mental strain?|つらいときは早く相談します。/If things are hard, talk to someone early.
