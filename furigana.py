@@ -26,17 +26,19 @@ def mark(t, r):
 
 
 ALWAYS = {"者": "しゃ", "室": "しつ", "階": "かい", "空": "から", "札": "ふだ", "他": "ほか", "年": "ねん", "器": "き",
-          "貫": "かん", "升": "しょう", "明日": "あした"}
+          "貫": "かん", "升": "しょう", "明日": "あした", "枚": "まい", "表": "ひょう", "庫": "こ", "乳": "にゅう", "鏡": "かがみ",
+          "名": "めい"}
 # Single kanji read one way after another kanji and another way elsewhere.
 JOINED = {"数": ("すう", "かず"), "箱": ("ばこ", "はこ"), "品": ("ひん", "しな"), "後": ("ご", "あと"), "中": ("ちゅう", "なか"),
-          "時": ("じ", "とき"), "物": ("ぶつ", "もの"), "車": ("しゃ", "くるま"), "店": ("てん", "みせ"), "人": ("にん", "ひと")}
+          "時": ("じ", "とき"), "物": ("ぶつ", "もの"), "車": ("しゃ", "くるま"), "店": ("てん", "みせ"), "人": ("にん", "ひと"),
+          "日": ("び", "ひ"), "外": ("がい", "そと")}
 
 
 def reading(t, w, before):
     if t in ALWAYS:
         return ALWAYS[t]
     if t in JOINED:
-        joined = bool(re.search(KANJI + "$", before)) or (t in "数箱車店" and bool(re.search("[ァ-ヶーA-Z]$", before)))
+        joined = bool(re.search(KANJI + "$", before)) or (t in "数箱車店外" and bool(re.search("[ァ-ヶーA-Z]$", before)))
         return JOINED[t][0 if joined else 1]
     if t == "方" and not re.search("[左右上下前後]の$", before) and re.search("[たるのな]$|んだ$", before):
         return "かた"

@@ -13,7 +13,7 @@ with sync_playwright() as p:
     def open_page(saved=None, width=390, calm=True):
         c = b.new_context(viewport=dict(width=width, height=800), reduced_motion="reduce" if calm else "no-preference")
         page = c.new_page()
-        page.set_default_timeout(5000)
+        page.set_default_timeout(5000); page.set_default_navigation_timeout(30000)
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.goto(url)
         if saved is not None:
@@ -67,15 +67,78 @@ with sync_playwright() as p:
     assert page.locator(".review li:visible").count() == 36
 
     # Mistakes disappear when answered correctly
-    page.click("nav >> text=Mistakes")
-    page.click("text=Practice mistakes")
+    page.click("nav >> text=Review")
+    page.click("[data-act=review]")
     for _ in range(wrong):
         page.evaluate("actions.pick(1);actions.next()")
     check(page, "state.miss.length===0 && location.hash==='#result'")
 
+    # Fixed mistakes come back after 1 day, again after 4 days, and then stay away
+    check(page, f"Object.keys(state.later).length==={wrong}")
+    page.evaluate("wake()"); check(page, "state.miss.length===0")
+    for left in (wrong, 0):
+        page.evaluate("()=>{for(const x of Object.values(state.later))x[1]=1;state.runs={};go('mistakes')}")
+        check(page, f"state.miss.length==={wrong}")
+        page.evaluate("()=>{for(const id of [...state.miss])mark(id,1);save()}")
+        check(page, f"Object.keys(state.later).length==={left} && state.miss.length===0")
+
     # Time runs out during an exam, and while the student is on another page
-    page.evaluate("actions.exam(1,{dataset:{n:'1'}});state.runs[14].until=Date.now()-1;clock()")
-    check(page, "location.hash==='#result' && !state.runs[14] && state.miss.length===36")
+    # Only answered questions count: a blank exam leaves no mistakes and no result
+    page.evaluate("()=>{window.had=state.history.length;actions.exam(1,{dataset:{n:'1'}});actions.pick(2);state.runs[14].until=Date.now()-1;clock()}")
+    check(page, "location.hash==='#result' && !state.runs[14] && state.miss.length===1 && state.history.length===had+1")
+    page.evaluate("()=>{state.miss=[];actions.exam(2,{dataset:{n:'2'}});go('');state.runs[14].until=Date.now()-1;clock()}")
+    check(page, "state.miss.length===0 && state.history.length===had+1 && state.expired")
+    assert "Time ran out" in page.inner_text("main")
+    page.click("main .alert a"); check(page, "location.hash==='#result' && !state.expired")
+
+    # A running exam can be stopped
+    page.evaluate("actions.exam(2,{dataset:{n:'2'}});go('exams')")
+    page.once("dialog", lambda d: d.accept()); page.click("[data-act=stop]")
+    check(page, "!state.runs[14] && state.history.length===had+1")
+
+    # Exams start without English; using it is remembered
+    page.evaluate("actions.exam(3,{dataset:{n:'3'}})")
+    check(page, "state.en && document.body.classList.contains('noen') && !state.runs[14].en")
+    page.click(".switches >> text=English"); check(page, "state.runs[14].en && !document.body.classList.contains('noen')")
+    page.click(".switches >> text=English"); check(page, "state.runs[14].en && document.body.classList.contains('noen')")
+    page.evaluate("actions.pick(1);actions.submit()")
+    check(page, "state.history.at(-1).en && !document.body.classList.contains('noen')")
+
+    # The keyboard keeps its place after every answer
+    page.evaluate("()=>{state.runs={};actions.begin(0)}")
+    page.keyboard.press("1"); check(page, "document.activeElement.matches('.explain h2')")
+    page.keyboard.press("Enter"); check(page, "state.runs[0].pos===1 && document.activeElement.matches('.ask h1')")
+
+    # Two tabs: the older tab takes over the newer progress and does not erase it
+    page.evaluate("localStorage.clear();state=load();go('')")
+    second = page.context.new_page(); second.goto(url)
+    second.evaluate("()=>{state.done[0]=true;save()}")
+    page.wait_for_function("state.done[0]===true")
+    page.evaluate("go('words')")
+    check(second, "JSON.parse(localStorage.getItem(site.key)).done[0]===true")
+    second.close()
+
+    # The student is told when progress cannot be saved
+    page.evaluate("()=>{window.real=Storage.prototype.setItem;Storage.prototype.setItem=()=>{throw Error('full')};state.steps[3]={};go('')}")
+    assert "not saving" in page.inner_text("main")
+    page.evaluate("()=>{Storage.prototype.setItem=real;state.steps={};go('exams');go('')}")
+    assert "not saving" not in page.inner_text("main")
+
+    # Three questions with the same choices are not next to each other
+    check(page, """days.slice(0,14).every((_,d)=>{const ids=spread(d),g=ids.map(id=>question(id).slice(1,4).map(o=>o[0]).sort().join());
+      return new Set(ids).size===days[d].q.length && ids.length===days[d].q.length && g.every((x,i)=>i<1||x!==g[i-1])})""")
+
+    # All choices are visible on a short phone, in the exam as it starts
+    page.set_viewport_size(dict(width=360, height=640))
+    for n in (["0", "full"] if page.evaluate("!!site.full") else ["0", "5"]):
+        page.evaluate("n=>{state.runs={};actions.exam(+n,{dataset:{n}})}", n)
+        hidden = page.evaluate("""()=>{let n=0;const r=state.runs[14];for(let i=0;i<r.ids.length;i++){r.pos=i;render();scrollTo(0,0);
+          if([...document.querySelectorAll('.choices button')].pop().getBoundingClientRect().bottom>document.querySelector('.quiz-foot').getBoundingClientRect().top+1)n++}return n}""")
+        print("choices below the buttons, exam", n, hidden)
+        assert hidden <= 5, hidden
+    page.set_viewport_size(dict(width=390, height=800))
+    page.evaluate("localStorage.clear();state=load();go('')")
+
     page.evaluate("actions.exam(1,{dataset:{n:'1'}});go('words');state.runs[14].until=Date.now()-1;clock()")
     check(page, "location.hash==='#words' && !state.runs[14]")
     page.evaluate("localStorage.clear();state=load();go('')")
@@ -108,12 +171,53 @@ with sync_playwright() as p:
     page.evaluate("go('')")
     assert "14 of 14" in page.inner_text("main")
 
+    # Today's review: the mistake is included, ten different questions, no exam questions
+    page.evaluate("go('mistakes')")
+    assert page.locator(".levels li").count() == 14
+    page.click("[data-act=today]")
+    check(page, "new Set(state.runs.today.ids).size===10 && state.runs.today.ids.includes(state.miss[0]) && state.runs.today.ids.every(id=>parseInt(id)<14)")
+    page.evaluate("()=>{for(let i=0;i<10;i++){actions.pick(1);actions.next()}}")
+    assert "review finished" in page.inner_text("h1")
+    page.evaluate("go('mistakes')"); assert "review is done" in page.inner_text(".today")
+    # The mistake was answered right today, but the score waits for later days
+    check(page, "Object.keys(state.later).length===1 && levels()[0].d===0 && levels()[0].right===levels()[0].n-1")
+    check(page, "state.miss.length===0 && !state.runs.today && !('today' in state.done)")
+
+    # Listening: every Japanese text can be read, with no furigana read twice and no symbols left
+    page.evaluate("go('read-1')")
+    bad = page.evaluate("""days.flatMap(d=>[...(d.story||[]),...(d.notes||[]).flatMap(n=>[[n[0]],[n[2]]]),...d.v,...d.q.flat()].map(x=>spoken(x[0]))).filter(t=>/[<>−＋÷×＝㎡㎥]/.test(t))""")
+    assert not bad, bad[:5]
+    page.evaluate("""()=>{window.said=[];window.SpeechSynthesisUtterance=function(t){this.text=t};
+      Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{cancel(){},getVoices:()=>[{lang:'ja-JP',name:'Test'}],speak(u){said.push(u.text);if(said.length<99)setTimeout(u.onend,1)}}});findVoice()}""")
+    page.click(".story [data-act=say]")
+    page.wait_for_function("said.length>3 && !document.querySelector('.talking')")
+    page.evaluate("speechSynthesis.getVoices=()=>[];findVoice()")
+    assert not page.locator("[data-act=say]").first.is_visible() and page.locator(".needvoice").is_visible()
+
     # Flashcards and search
     page.evaluate("go('cards-1')")
     page.click("text=Show meaning"); page.click("text=Again")
     for _ in range(page.evaluate("days[0].v.length")):
         page.click("text=Show meaning"); page.click("text=I know it")
     assert "You know all" in page.inner_text("h1")
+    page.evaluate("go('cards-due')"); assert "No words" in page.inner_text("h1")
+    page.evaluate("()=>{for(const x of Object.values(state.cards))x[1]=1;go('mistakes')}")
+    page.click("a[href='#cards-due']")
+    for _ in range(page.evaluate("days[0].v.length")):
+        page.click("text=Show meaning"); page.click("text=I know it")
+    assert "Finished" in page.inner_text("h1")
+    check(page, "dueWords().length===0 && Object.values(state.cards).every(x=>x[0]>=1&&x[1]>Date.now())")
+
+    # Readiness: only new exams without English count
+    page.evaluate("""()=>{window.h=(paper,more)=>({s:site.exam.sections.map(x=>x.n),paper,fresh:true,en:false,...more});
+      state.history=[h(0),h(1),h(1,{fresh:false}),h(2,{en:true})];go('exams')}""")
+    assert "2 of 3" in page.inner_text(".ready")
+    page.evaluate("()=>{state.history.push(h(5));go('exams')}")
+    assert "good shape" in page.inner_text(".ready")
+    page.evaluate("()=>{state.history.push(h(6,{s:[0,0]}));go('exams')}")
+    assert "0 of 3" in page.inner_text(".ready")
+    page.evaluate("""()=>{state.history=[];state.exams={};for(const n of [3,3]){actions.exam(n,{dataset:{n}});for(let i=0;i<36;i++){actions.pick(1);actions.next()};actions.submit()}}""")
+    check(page, "state.history[0].fresh && !state.history[1].fresh && streak()===1")
     page.click("nav >> text=Words")
     for want in page.evaluate("""(()=>{const j=days[0].v[0][0];return [j.replace(/<rt>.*?<\\/rt>|<[^>]+>/g,''),
         j.replace(/<ruby>.*?<rt>(.*?)<\\/rt><\\/ruby>/g,'$1'), days[0].v[0][1].toUpperCase()]})()"""):
@@ -132,7 +236,7 @@ with sync_playwright() as p:
     # Every page fits every screen and has targets that are easy to press
     for width in (320, 390, 768, 1024, 1280):
         page.set_viewport_size(dict(width=width, height=800))
-        for where in ("", "read-1", "read-5", "read-9", "words-1", "practice-3", "cards-2", "exams", "exam-1", "words", "mistakes", "quiz"):
+        for where in ("", "read-1", "read-5", "read-9", "words-1", "practice-3", "cards-2", "cards-due", "exams", "exam-1", "words", "mistakes", "quiz"):
             page.evaluate("w=>go(w)", where)
             check(page, fits)
             small = page.evaluate("[...document.querySelectorAll('a:not(.skip),button')].filter(e=>e.offsetParent&&!e.closest('footer')&&(e.getBoundingClientRect().height<43||e.getBoundingClientRect().width<43)).map(e=>e.outerHTML.slice(0,90))")
@@ -170,6 +274,23 @@ with sync_playwright() as p:
         check(old, "doneCount()===2 && state.done[2] && !state.ruby && state.miss.includes('1-2') && state.miss.includes('15-31')")
         check(old, "state.exams.full.s[0]===21 && state.exams.full.s[1]===13")
         old.reload(); check(old, "doneCount()===2 && state.v===2")
+    # Works without internet after the first visit
+    if url.startswith("file:"):
+        import functools, http.server, threading
+        class Quiet(http.server.SimpleHTTPRequestHandler):
+            def log_message(self, *a): pass
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(Path(__file__).parent)))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        web = f"http://localhost:{server.server_port}/"
+    else:
+        web = url
+    c = b.new_context(); off = c.new_page(); off.goto(web)
+    off.evaluate("navigator.serviceWorker.ready.then(()=>1)")
+    c.set_offline(True)
+    if url.startswith("file:"): server.shutdown(); server.server_close()
+    off.reload(); off.wait_for_selector(".tickets"); off.evaluate("go('read-3')"); off.wait_for_selector(".notes"); assert off.locator(".notes li").count() >= 7
+    c.close()
+
     broken = open_page(); broken.evaluate("localStorage.setItem(site.key,'broken')"); broken.reload()
     broken.wait_for_selector(".tickets")
 

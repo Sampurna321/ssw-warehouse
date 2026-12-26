@@ -150,20 +150,21 @@ main { flex: 1; padding: 28px 0 72px; }
 .lesson > p { margin-bottom: 16px; }
 .lesson > h3 { font-size: 1.05rem; margin: 26px 0 10px; }
 .story { background: var(--line-pale); padding: clamp(20px, 4vw, 34px); }
-.story h2 { margin: 0 0 12px; }
+.story h2 { margin: 0; }
 .story p + p { margin-top: 20px; }
 .story [lang] { font-size: 1.18rem; line-height: 2; }
 .story .en, .notes p .en { margin-top: 4px; color: #414b55; }
 .onward { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
 .method { max-width: 65ch; margin-bottom: 18px; }
 .words { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 1px; padding: 1px; }
-.words > div { background: #fff; padding: 12px 14px; line-height: 1.35; box-shadow: 0 0 0 1px var(--rule); }
+.words > div { background: #fff; padding: 12px 14px; line-height: 1.35; box-shadow: 0 0 0 1px var(--rule); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.words p { min-width: 0; } .words .say { border: 0; padding: 0; min-width: 44px; background: none; }
 .words [lang] { font-weight: 700; font-size: 1.1rem; }
 .words .en { color: var(--soft); font-size: 0.97rem; }
 .notes { background: #fff; counter-reset: note; }
 .notes li { counter-increment: note; position: relative; padding: 22px 22px 22px 66px; border-top: 1px solid var(--rule); }
 .notes li::before { content: counter(note); position: absolute; left: 20px; top: 24px; font: 800 1.7rem/1 Figtree; color: var(--line); }
-.notes h3 { font-size: 1.15rem; margin-bottom: 8px; } .notes h3 .en { display: inline; margin-left: 10px; font-size: 1rem; color: var(--soft); }
+.notes h3 { font-size: 1.15rem; flex: 1; } .notes .row-head { flex-wrap: nowrap; align-items: flex-start; margin-bottom: 8px; } .notes h3 .en { display: inline; margin-left: 10px; font-size: 1rem; color: var(--soft); }
 .notes p [lang] { line-height: 1.95; }
 .drawings { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-bottom: 20px; }
 .drawings figure { background: #fff; padding: 14px; font-size: 0.95rem; }
@@ -171,6 +172,38 @@ main { flex: 1; padding: 28px 0 72px; }
 .drawings rect { stroke: #fff; stroke-width: 1.5; }
 .cues { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
 .cues li { background: #fff; padding: 10px 14px; } .cues li span { margin-right: 8px; }
+
+/* Listening */
+.say { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 46px; min-height: 46px; padding: 0 10px; background: #fff; border: 1px solid var(--rule); border-radius: 6px; color: var(--line-dark); font-weight: 700; }
+.say:hover, .say[aria-pressed="true"] { border-color: var(--line); }
+.say[aria-pressed="true"] { background: var(--line); color: #fff; }
+.sounds { display: flex; gap: 8px; }
+.ask .sounds { margin-bottom: 14px; }
+.talking > .say, .talking > * > .say[data-act], .talking > .row-head .say[data-act] { background: var(--yellow); border-color: var(--ink); color: var(--ink); }
+[lang="ja"].talking { background: linear-gradient(transparent 62%, var(--yellow) 62%); }
+.novoice .say, body:not(.novoice) .needvoice { display: none; }
+.why { display: flex; gap: 12px; justify-content: space-between; align-items: flex-start; }
+
+/* Review */
+.today { background: #fff; border-left: 10px solid var(--line); padding: 20px 24px; margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; }
+.today .onward { margin: 0; }
+main > .today { margin: 0 0 30px; } main > .hero + .today { margin: 20px 0 0; }
+main > .levels ~ h2, main > h2 { margin-top: 34px; }
+.levels { background: #fff; }
+.levels a { display: grid; grid-template-columns: 50px 1fr auto minmax(90px, 220px); align-items: center; gap: 14px; padding: 10px 18px; border-bottom: 1px solid var(--rule); text-decoration: none; line-height: 1.4; }
+.levels a:hover { background: var(--ground); }
+.levels b { font: 800 1.2rem/1 Figtree; } .levels .bar { height: 14px; display: block; }
+.ready { background: #fff; padding: 22px 26px; margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+.ready > div:last-child { flex: 1; min-width: 240px; }
+.lamps { display: flex; gap: 10px; }
+.lamps i { width: 46px; height: 46px; border-radius: 50%; border: 5px solid #8b95a0; display: grid; place-items: center; }
+.lamps .on { background: var(--good); border-color: var(--good); color: #fff; }
+
+.part { margin: 26px 0 8px; font-size: 1.1rem; } .part + .quiet { margin-bottom: 10px; }
+.today h2 .icon { color: var(--good); margin-right: 6px; }
+.alert .onward { margin: 0; }
+[tabindex="-1"]:focus { outline: none; }
+.choices rt { font-size: 0.64em; }
 
 /* Single column pages */
 .narrow { width: min(720px, 100%); margin-inline: auto; background: #fff; padding: clamp(20px, 4vw, 40px); border-top: 10px solid var(--line); }
@@ -283,7 +316,17 @@ footer { background: var(--ink); color: #d5dae0; padding: 26px 0; font-size: 0.9
   .quiz-foot .btn[data-act="next"] { flex: 1; min-width: 0; } .quiz-foot .btn { padding-inline: 14px; }
   .narrow > .btn, .onward .btn { width: 100%; }
   .steps a { flex-direction: column; gap: 4px; min-height: 84px; font-size: 0.95rem; text-align: center; }
+  .levels a { grid-template-columns: 50px 1fr auto; padding: 10px; } .levels .bar { grid-column: 2 / -1; margin: 0; }
+  .today { padding: 16px; } .today .onward { width: 100%; }
+  .words .say { min-width: 43px; }
   .notes li { padding: 18px 14px 18px 48px; } .notes li::before { left: 14px; top: 20px; font-size: 1.4rem; } .notes h3 .en { display: block; margin: 0; }
 }
 @media (max-width: 380px) { .words { grid-template-columns: 1fr; } .tools button { padding: 0 7px; font-size: 0.86rem; } .quiz-foot [data-act="flag"] span { font-size: 0.85rem; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+/* Short phones: all three choices should fit above the buttons */
+@media (max-width: 720px) and (max-height: 760px) {
+  .quiz-top { padding-block: 0 6px; } .quiz-foot { padding-top: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom)); }
+  .ask { padding: 8px 0 16px; } .switches { margin-bottom: 4px; } .ask .sounds { margin-bottom: 6px; }
+  .ask h1 { font-size: 1.15rem; margin-bottom: 10px; } .choices { gap: 6px; }
+  .choices button { min-height: 52px; padding: 4px 12px; gap: 10px; grid-template-columns: 32px 1fr auto; } .choices button > b { width: 32px; height: 32px; }
+}

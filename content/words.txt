@@ -1,0 +1,7 @@
+1|バースガイド/Berth guide|免震装置/Base isolation
+2|両面使用パレット/Reversible pallet|木製パレット/Wooden pallet|紙製パレット/Paper pallet|タンクコンテナ/Tank container|冷凍車/Freezer truck
+3|帳簿棚卸/Book inventory|名義変更/Change of ownership|運送業者/Carrier|運賃/Freight charge
+4|納品書/Delivery note|外装検査/Outer packaging check|耐寒服/Cold-proof clothing|保護メガネ/Safety goggles|防じんマスク/Dust mask
+6|気泡緩衝材/Bubble wrap|カッティング/Cutting
+7|凍傷/Frostbite|定期健康診断/Regular health check|安全衛生教育/Safety and health training|ストレスチェック/Stress check
+8|標識/Sign|高所作業車/Aerial work platform

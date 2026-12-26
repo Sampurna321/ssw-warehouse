@@ -14,7 +14,7 @@
 通路に水が少しこぼれています。どうしますか。/A little water has spilled in the aisle. What do you do?|人が滑って転ぶのを防ぎます。/It stops people slipping.
 薬品の容器が割れ、強いにおいがします。どうしますか。/A chemical container has broken and smells strong. What do you do?|吸い込むと危険な可能性があります。/Breathing it in could be dangerous.
 空の段ボールが非常口の前にあります。どうしますか。/Empty cartons are in front of the emergency exit. What do you do?|避難の邪魔になる物を置きません。/Nothing may block the escape route.
-@8|安定した踏み台を使う/Use a stable step|担当者に高い所作業車を頼む/Ask trained staff for a work platform|下の段から取る/Take it from the lower level
+@8|安定した踏み台を使う/Use a stable step|担当者に高所作業車を頼む/Ask trained staff for a work platform|下の段から取る/Take it from the lower level
 手が少し届かない棚の軽い箱を取ります。どうしますか。/You need a light box on a shelf just out of reach. What do you do?|棚や箱に登ってはいけません。/Never climb on shelves or boxes.
 高さ6 mの照明を直す必要があります。どうしますか。/A light 6 m up needs repair. What do you do?|資格と墜落防止が必要な作業です。/It needs qualifications and fall protection.
 同じ商品が高い棚と腰の高さの棚にあります。指定はありません。どうしますか。/The same item is on a high shelf and at waist height, with no rule. What do you do?|安全で体も楽な場所を選びます。/Choose the safer and easier place.

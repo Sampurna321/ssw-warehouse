@@ -1,0 +1,17 @@
+{
+  "name": "Sōko 倉庫",
+  "short_name": "Sōko",
+  "description": "Practice for the warehouse Specified Skilled Worker test",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a52c4",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

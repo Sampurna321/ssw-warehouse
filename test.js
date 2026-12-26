@@ -31,8 +31,26 @@ days.forEach((d, i) => {
     seen.set(text, at);
   });
 });
+
+// The length of a choice must not give the answer away.
+days.forEach((d, i) => {
+  for (const pick of [Math.max, Math.min]) {
+    let right = 0;
+    for (const q of d.q) {
+      const size = q.slice(1, 4).map((o) => plain(o[0]).length),
+        best = size.filter((n) => n === pick(...size)).length;
+      if (size[0] === pick(...size)) right += 1 / best;
+    }
+    assert(right / d.q.length <= 0.45, `day ${i + 1}: ${Math.round((right / d.q.length) * 100)}% can be guessed from the length`);
+  }
+});
+// Names asked in exams must be taught in the lessons. Descriptions such as 場所と利用時間 may stay.
+const taught = days.slice(0, 14).map((d) => [...d.story, ...d.notes.map((n) => [n[0] + n[2]]), ...d.v, ...d.q.flat()].map((x) => plain(x[0])).join()).join();
+const unknown = days[14].q.map((q) => plain(q[1][0])).filter((a) => a.length <= 12 && !/[うくぐすつぬぶむるい]$|\d/.test(a) && !taught.includes(a));
+assert(unknown.length <= 45, "not in any lesson: " + unknown.join("、"));
+
 assert.equal(days[14].q.length, 360);
-assert(days[14].source.every((d) => d >= 0 && d < 14));
+for (const d of days.slice(14)) assert(d.source.length === d.q.length && d.source.every((n) => n >= 0 && n < 14));
 
 // The ten exams: 36 questions each and no question in two exams.
 const app = fs.readFileSync("app.js", "utf8");
