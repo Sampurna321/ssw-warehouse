@@ -46,3 +46,11 @@ python verify.py
 ```
 
 Set `PYTHONIOENCODING=utf-8` on Windows. Add new questions at the end: saved mistakes use question positions.
+
+## Design rules
+
+- Colours are variables at the top of `style.css`, with a dark set under `[data-theme="dark"]`. Use `--mark` for coloured text and borders, and `--line` only behind white text. `verify.py` checks the contrast in both modes.
+- Dark mode follows the device. The moon button saves a choice in `machi-theme`, shared with the home page and the other courses.
+- Daily goal: 10 answers or flashcards. The week shows study days. Missing a day has no penalty.
+- After an answer the page stays at the question, and the result opens in a panel at the bottom.
+- Movement is short, plays once, and is off for people who prefer less motion.

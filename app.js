@@ -23,7 +23,7 @@ function load() {
   if (old.last) old.recent = { ...old.last };
   delete old.last;
   delete old.papers;
-  const s = { done: {}, steps: {}, runs: {}, miss: [], exams: {}, ok: {}, later: {}, cards: {}, ruby: true, en: true, examEn: false, ...old, v: 2 };
+  const s = { done: {}, steps: {}, runs: {}, miss: [], exams: {}, ok: {}, later: {}, cards: {}, days: {}, ruby: true, en: true, examEn: false, ...old, v: 2 };
   for (const e of Object.values(s.exams)) e.at ||= Date.now();
   // Lessons can grow: extend unfinished ones without changing saved answers.
   for (let d = 0; d < LESSONS; d++) {
@@ -206,6 +206,20 @@ function streak() {
   return seen.size;
 }
 
+/* ---------- Daily goal: answers and flashcards of each day, state.days = { "2026-1-31": 12 } ---------- */
+const GOAL = 10;
+const dayKey = (move = 0) => {
+  const d = new Date();
+  d.setDate(d.getDate() + move);
+  return [d.getFullYear(), d.getMonth() + 1, d.getDate()].join("-");
+};
+const studied = (move = 0) => state.days[dayKey(move)] || 0;
+function count() {
+  state.days[dayKey()] = studied() + 1;
+  // Only this week is shown, so older days are not needed.
+  for (const old of Object.keys(state.days).filter((k) => k !== dayKey()).slice(0, -14)) delete state.days[old];
+}
+
 /* ---------- Listening: the browser reads Japanese aloud ---------- */
 let voice = null,
   talk = 0;
@@ -244,7 +258,7 @@ function say(box) {
   if (playing || !voice) return;
   const mine = talk;
   // Short sentences: some browsers stop in the middle of a long text.
-  const parts = [...box.querySelectorAll("[lang=ja]")].flatMap((el) =>
+  const parts = [...box.querySelectorAll("[lang=ja]:not(button)")].flatMap((el) =>
     (spoken(el.innerHTML).match(/[^。？]+[。？]?/g) || []).map((text) => [el, text]),
   );
   box.classList.add("talking");
@@ -326,6 +340,14 @@ function sign(d) {
     <div class="band">${side(d - 1, "prev")}<i></i>${side(d + 1, "next")}</div>
   </div>`;
 }
+// Lessons use one short row, so the text starts higher on a phone.
+function head(d) {
+  const side = (n, name) =>
+    n < 0 || n >= LESSONS
+      ? "<span></span>"
+      : link("day-" + (n + 1), `${icon(name)}<span class="sr">Day ${n + 1}: ${days[n].title[1]}</span>`, "side");
+  return `<div class="head">${side(d - 1, "back")}<div>${badge(d)}<h1>${pair(days[d].title)}</h1></div>${side(d + 1, "go")}</div>`;
+}
 function ticket(paper) {
   const e = state.exams[paper],
     going = state.runs[EXAM]?.paper === paper,
@@ -355,11 +377,11 @@ function plan() {
       : `${sign(d)}<p class="under"><span>${n ? "Your next lesson" : "Your first lesson"}: a short reading, ${plural(lesson.v.length, "word")} and ${plural(lesson.q.length, "question")}.</span>
          ${link("day-" + (d + 1), (running ? "Continue lesson" : "Start lesson") + icon("go"))}</p>`;
   return `<section class="hero"><img src="art.svg" alt="" width="680" height="320">${hero}</section>
-    ${n || state.miss.length || dueWords().length ? today() : ""}
-    <section class="exit" aria-labelledby="exit-title">
-      <div class="exit-head"><h2 id="exit-title"><span lang="ja"><ruby>模擬<rt>もぎ</rt></ruby><ruby>試験<rt>しけん</rt></ruby></span> Mock exams</h2>
+    <section class="daily" aria-label="Your day">${goal()}${n || state.miss.length || dueWords().length ? today() : ""}</section>
+    <section class="exit small" aria-labelledby="exit-title">
+      <div><h2 id="exit-title"><span lang="ja"><ruby>模擬<rt>もぎ</rt></ruby><ruby>試験<rt>しけん</rt></ruby></span> Mock exams</h2>
       <p>36 questions in 60 minutes. Take any exam now, even before you finish the lessons.</p></div>
-      ${tickets()}
+      ${state.runs[EXAM] ? act("resume", "Continue exam" + icon("go"), "btn plain") : link("exams", "Choose an exam" + icon("go"), "btn plain")}
     </section>
     <section class="route" aria-labelledby="route-title">
       <div class="row-head"><h2 id="route-title">14-day study plan</h2><p>${n} of ${LESSONS} days finished</p></div>
@@ -381,6 +403,20 @@ function plan() {
         })
         .join("")}</ol>
     </section>`;
+}
+const WEEK = [["月", "Monday"], ["火", "Tuesday"], ["水", "Wednesday"], ["木", "Thursday"], ["金", "Friday"], ["土", "Saturday"], ["日", "Sunday"]];
+// Shows what was done. An empty day is only empty: nothing is lost by taking a rest.
+function goal() {
+  const n = studied(),
+    now = (new Date().getDay() + 6) % 7,
+    done = n >= GOAL,
+    active = WEEK.filter((_, i) => i <= now && studied(i - now)).length;
+  return `<div class="goal"><div class="ring ${done ? "full" : ""}" style="--part:${Math.min(1, n / GOAL)}" aria-hidden="true"><span>${done ? icon("tick") : `<b>${n}</b>/${GOAL}`}</span></div>
+    <div><h2>${done ? "Today’s goal is done" : "Today’s goal"}</h2><p>${done ? `${plural(n, "answer")} today. Everything more is extra.` : n ? `${plural(GOAL - n, "more answer")} to go.` : `Answer ${GOAL} questions or flashcards.`}</p></div>
+    <div class="week"><ol>${WEEK.map(([ja, en], i) => {
+      const k = i > now ? 0 : studied(i - now);
+      return `<li class="${k >= GOAL ? "full" : k ? "some" : ""} ${i === now ? "now" : ""}"><span class="sr">${en}: ${i > now ? "not yet" : k >= GOAL ? "goal done" : k ? "studied" : "no study"}</span><i aria-hidden="true">${k >= GOAL ? icon("tick") : ""}</i><span lang="ja" aria-hidden="true">${ja}</span></li>`;
+    }).join("")}</ol>${active ? `<p>${plural(active, "study day")} this week</p>` : ""}</div></div>`;
 }
 function today() {
   const words = dueWords().length,
@@ -435,7 +471,7 @@ function lesson(d, step = stepNow(d)) {
       <p>First ${plural(x.terms, "work question")}, then ${plural(x.q.length - x.terms, "word question")}. You see the answer and the reason after each one.</p>
       <p class="onward">${act("begin", (r ? "Continue at question " + (r.pos + 1) : state.done[d] ? "Practice again" : "Start practice") + icon("go"), "btn", `data-n="${d}"`)} ${link("exams", "Mock exams", "btn plain")}</p>`,
   }[step]();
-  return `${sign(d)}<ol class="steps" aria-label="Steps of this day">${bar}</ol><div class="lesson">${body}<p class="quiet">Textbook pages: ${x.p}</p></div>`;
+  return `${head(d)}<ol class="steps" aria-label="Steps of this day">${bar}</ol><div class="lesson">${body}<p class="quiet">Textbook pages: ${x.p}</p></div>`;
 }
 function cards(d) {
   const due = d === "due";
@@ -543,7 +579,7 @@ function mistakes() {
     }
     ${later ? `<p class="measure">${plural(later, "fixed mistake")} will come back on another day.</p>` : ""}`;
 }
-function explain(id, answer) {
+function explain(id, answer, sheet) {
   const from = sourceDay(id);
   return `<div class="explain ${answer === 1 ? "good" : "bad"}"><h2 tabindex="-1">${icon(answer === 1 ? "tick" : "cross")}${
     answer === 1
@@ -551,7 +587,7 @@ function explain(id, answer) {
       : answer
         ? '<span lang="ja">不正解</span> Not correct'
         : "No answer"
-  }</h2><div data-talk class="why"><p>${pair(question(id)[4])}</p>${listen()}</div>${
+  }</h2>${sheet && answer !== 1 ? `<p class="answer">${icon("tick")}<span>${pair(question(id)[1])}</span></p>` : ""}<div data-talk class="why"><p>${pair(question(id)[4])}</p>${listen()}</div>${
     answer !== 1 && from != null ? `<p>${link("read-" + (from + 1), `Read Day ${from + 1} again: ${days[from].title[1]}`, "text")}</p>` : ""
   }</div>`;
 }
@@ -575,21 +611,21 @@ function quiz() {
     <div class="quiz-top">${link(isExam ? "exams" : key in days ? "practice-" + (key + 1) : "mistakes", icon("cross") + '<span class="sr">Leave</span>', "leave")}
       <p>${where}</p><p class="count"><b>${i + 1}</b> / ${r.ids.length}</p>${isExam ? '<p class="clock" data-clock></p>' : ""}
       <progress max="${r.ids.length}" value="${isExam ? Object.keys(r.answers).length : i + (a ? 1 : 0)}" aria-label="Questions answered"></progress></div>
-    <div class="ask"><div class="switches">${$(".tools").innerHTML}</div><div data-talk>${isExam ? "" : `<div class="sounds">${listen("Listen")}${slow()}</div>`}<h1 tabindex="-1">${pair(q[0])}</h1>
+    <div class="ask"><div data-talk><div class="aids">${isExam ? "" : `<div class="sounds">${listen("Listen")}${slow()}</div>`}<div class="switches">${[...document.querySelectorAll(".tools [data-set]")].map((b) => b.outerHTML).join("")}</div></div><h1 tabindex="-1">${pair(q[0])}</h1>
     <div class="choices">${r.orders[i]
       .map((v, n) => {
         const cls = reveal ? (v === 1 ? "yes" : v === a ? "no" : "dim") : a === v ? "chosen" : "";
         return `<button type="button" class="${cls}" data-act="pick" data-n="${v}" ${reveal ? "disabled" : isExam ? `aria-pressed="${a === v}"` : ""}><b>${n + 1}</b><span>${pair(q[v])}</span>${reveal && v === 1 ? icon("tick") : reveal && v === a ? icon("cross") : ""}</button>`;
       })
       .join("")}</div></div>
-    ${reveal ? explain(id, a) : ""}</div>
-    <div class="quiz-foot">${
+    </div>
+    <div class="quiz-foot ${reveal ? (a === 1 ? "good" : "bad") : ""}">${reveal ? explain(id, a, true) : ""}<div class="foot-row">${
       isExam
         ? act("prev", icon("back") + '<span class="sr">Previous question</span>', "btn plain square", i ? "" : "disabled") +
           act("flag", icon("flag") + "<span>Check later</span>", "btn plain " + (r.flags?.[i] ? "on" : ""), `aria-pressed="${!!r.flags?.[i]}"`) +
           act("next", (last ? "Check answers" : "Next") + icon("go"))
         : act("next", (last ? "See result" : "Next") + icon("go"), "btn", a ? "" : "disabled")
-    }</div></section>`;
+    }</div></div></section>`;
 }
 function check() {
   const r = state.runs[EXAM];
@@ -614,6 +650,9 @@ function check() {
       .join("")}
     ${act("submit", "Submit exam")} ${link("quiz", "Back to questions", "btn plain")}</section>`;
 }
+// The train moves from the finished lesson to the next one.
+const arrive = (d) =>
+  `<div class="arrive" aria-hidden="true">${badge(d)}<span><i></i></span>${d + 1 < LESSONS ? badge(d + 1) : `<span class="badge">${icon("tick")}</span>`}</div>`;
 function result() {
   const r = state.recent;
   if (!r) return null;
@@ -624,7 +663,8 @@ function result() {
     const lesson = r.key in days,
       next = lesson ? nextDay() : -1;
     return `<section class="narrow"><h1><span lang="ja">${right === n ? "よくできました" : "お<ruby>疲<rt>つか</rt></ruby>れさまでした"}</span><span class="en always">${lesson ? "Day " + (r.key + 1) + " finished" : r.key === "today" ? "Today’s review finished" : "Mistake practice finished"}</span></h1>
-      <p class="score"><b>${right}</b> / ${n} correct</p>
+      ${lesson ? arrive(r.key) : ""}<p class="score"><b>${right}</b> / ${n} correct</p>
+      <section class="daily" aria-label="Your day">${goal()}</section>
       ${right < n ? `<p>Wrong answers are saved in Review.</p>` : ""}
       ${next >= 0 ? link("day-" + (next + 1), "Go to Day " + (next + 1) + icon("go")) : link("exams", "Choose a mock exam" + icon("go"))}
       ${state.miss.length ? link("mistakes", "Practice mistakes", "btn plain") : link("", "Study plan", "btn plain")}</section>`;
@@ -641,7 +681,7 @@ function result() {
   const nextPaper = Array.from({ length: PAPERS }, (_, k) => k).find((k) => !state.exams[k]);
   return `<section class="narrow"><h1>${
     ok
-      ? '<span lang="ja"><ruby>合格<rt>ごうかく</rt></ruby></span><span class="en always">You passed ' + examName(r.paper).toLowerCase() + "</span>"
+      ? '<span lang="ja" class="seal"><ruby>合格<rt>ごうかく</rt></ruby></span><span class="en always">You passed ' + examName(r.paper).toLowerCase() + "</span>"
       : '<span lang="ja">もう<ruby>少<rt>すこ</rt></ruby>しです</span><span class="en always">Not passed yet: ' + examName(r.paper).toLowerCase() + "</span>"
   }</h1>
     <div class="bars">${rules(r.paper)
@@ -711,9 +751,20 @@ function draw() {
   // The page is drawn again after every answer: put the keyboard back where it was.
   const { act: name, n } = document.activeElement?.dataset || {};
   if (state.expired && location.hash === "#result") delete state.expired;
+  const old = moved ? null : $(".quiz progress")?.value;
   $("#main").innerHTML = (tab === "quiz" ? "" : notices()) + html;
   settings();
   clock();
+  // Pages move once when they open, not each time something on them changes.
+  document.body.classList.toggle("opened", moved);
+  document.body.classList.remove("down");
+  const line = $(".quiz progress");
+  if (line && old != null && old !== line.value) {
+    const value = line.value;
+    line.value = old;
+    line.getBoundingClientRect();
+    line.value = value;
+  }
   if (moved) {
     scrollTo(0, 0);
     $("#main").focus({ preventScroll: true });
@@ -733,7 +784,8 @@ function notices() {
 function render() {
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (before !== location.hash && document.startViewTransition && !calm && !document.hidden)
-    document.startViewTransition(draw);
+    // A quick second tap skips the animation. That is fine.
+    document.startViewTransition(draw).ready.catch(() => {});
   else draw();
 }
 function go(to) {
@@ -750,6 +802,45 @@ function settings() {
   document.body.classList.toggle("noruby", !state.ruby);
   for (const b of document.querySelectorAll("[data-set]")) b.setAttribute("aria-pressed", !!state[b.dataset.set === "en" ? english() : b.dataset.set]);
 }
+// Follows the device until the student chooses. All sites on this address share the choice.
+const dark = matchMedia("(prefers-color-scheme: dark)");
+const theme = () => document.documentElement.dataset.theme;
+function paint() {
+  let own = null;
+  try {
+    own = localStorage.getItem("machi-theme");
+  } catch {}
+  document.documentElement.dataset.theme = own || (dark.matches ? "dark" : "light");
+  showTheme();
+}
+function showTheme() {
+  $("#theme").setAttribute("aria-pressed", theme() === "dark");
+  $("meta[name=theme-color]").content = theme() === "dark" ? "#1a2127" : "#ffffff";
+}
+dark.addEventListener("change", paint);
+addEventListener("storage", paint);
+addEventListener("pageshow", paint);
+$("#theme").onclick = () => {
+  const want = theme() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = want;
+  try {
+    if ((want === "dark") === dark.matches) localStorage.removeItem("machi-theme");
+    else localStorage.setItem("machi-theme", want);
+  } catch {}
+  showTheme();
+};
+// On phones the top bar leaves while reading down and returns when scrolling up.
+let lastY = 0;
+addEventListener(
+  "scroll",
+  () => {
+    const y = Math.max(0, scrollY);
+    if (Math.abs(y - lastY) < 8) return;
+    document.body.classList.toggle("down", y > lastY && y > 120);
+    lastY = y;
+  },
+  { passive: true },
+);
 function clock() {
   const r = state.runs[EXAM];
   if (!r) return;
@@ -812,13 +903,19 @@ const actions = {
     const key = state.at,
       r = state.runs[key];
     if (key !== EXAM && r.answers[r.pos]) return;
+    if (!r.answers[r.pos]) count();
     r.answers[r.pos] = v;
     if (key !== EXAM) mark(r.ids[r.pos], v);
     render();
     // Moving to the heading also makes a screen reader say if the answer was right.
     if (key !== EXAM) {
+      $(".quiz")?.classList.add("answered");
+      scrollTo(0, 0);
+      // The panel names the right answer only when it covers that choice.
+      const sheet = $(".quiz-foot");
+      sheet.classList.add("seen");
+      if ($(".choices .yes").getBoundingClientRect().bottom > innerHeight - sheet.offsetHeight) sheet.classList.remove("seen");
       focusOn(".explain h2");
-      $(".explain")?.scrollIntoView({ block: "nearest" });
     }
   },
   next() {
@@ -828,6 +925,7 @@ const actions = {
     if (r.pos < r.ids.length - 1) {
       r.pos++;
       render();
+      $(".quiz")?.classList.add("next");
       scrollTo(0, 0);
       focusOn(".ask h1");
     } else if (key === EXAM) go("check");
@@ -840,6 +938,7 @@ const actions = {
   prev() {
     state.runs[state.at].pos--;
     render();
+    $(".quiz")?.classList.add("previous");
     focusOn(".ask h1");
   },
   flag() {
@@ -870,6 +969,7 @@ const actions = {
   known() {
     const id = deck.list.shift(),
       times = (state.cards[id]?.[0] || 0) + 1;
+    count();
     state.cards[id] = [times, inDays([1, 3, 7, 21][times - 1] || 60)];
     shown = false;
     render();
@@ -877,6 +977,7 @@ const actions = {
   },
   again() {
     const id = deck.list.shift();
+    count();
     state.cards[id] = [0, Date.now()];
     deck.list.push(id);
     shown = false;
@@ -949,6 +1050,7 @@ document.addEventListener("visibilitychange", () => document.hidden || sync());
 addEventListener("pagehide", hush);
 window.speechSynthesis?.addEventListener?.("voiceschanged", findVoice);
 findVoice();
+paint();
 setInterval(clock, 500);
 draw();
 // Keeps the course working without internet after the first visit.

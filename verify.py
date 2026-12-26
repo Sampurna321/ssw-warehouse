@@ -30,6 +30,7 @@ with sync_playwright() as p:
 
     # A new student opens an exam before finishing any lesson
     check(page, "doneCount()===0")
+    page.click("text=Choose an exam")
     page.click(".ticket >> nth=6")
     page.click("text=Start exam")
     check(page, "run=state.runs[14], run.paper===6 && run.ids.length===36")
@@ -138,6 +139,61 @@ with sync_playwright() as p:
         assert hidden <= 5, hidden
     page.set_viewport_size(dict(width=390, height=800))
     page.evaluate("localStorage.clear();state=load();go('')")
+
+    # Daily goal: answers and flashcards count once, and a day without study is only empty
+    page.evaluate("()=>{localStorage.clear();state=load();go('')}")
+    assert "Answer 10" in page.inner_text(".goal") and page.locator(".week li").count() == 7
+    page.evaluate("()=>{actions.begin(0);for(let i=0;i<9;i++){actions.pick(1);actions.pick(2);actions.next()};go('')}")
+    assert "1 more answer to go" in page.inner_text(".goal"), page.inner_text(".goal")
+    page.evaluate("go('cards-1')"); page.click("text=Show meaning"); page.click("text=I know it"); page.evaluate("go('')")
+    assert "goal is done" in page.inner_text(".goal") and page.locator(".week .full.now").count() == 1
+    page.evaluate("()=>{for(let i=60;i>0;i--)state.days[dayKey(-i)]=1;count()}"); check(page, "Object.keys(state.days).length<=15 && studied()===11")
+    page.evaluate("()=>{localStorage.clear();state=load();go('')}")
+
+    # After an answer the question stays on screen, and the right answer can always be read
+    for size in ((360, 640), (390, 800), (1280, 800)):
+        page.set_viewport_size(dict(width=size[0], height=size[1]))
+        bad = page.evaluate("""()=>{const bad=[];for(const d of [0,6,13]){state.runs={};start(d);go('');actions.begin(d);const r=state.runs[d];
+          for(let i=0;i<r.ids.length;i++){scrollTo(0,999);actions.pick(2);const f=document.querySelector('.quiz-foot').getBoundingClientRect(),h=document.querySelector('.ask h1 [lang]').getBoundingClientRect(),
+            y=document.querySelector('.choices .yes').getBoundingClientRect(),a=document.querySelector('.answer');
+            if(h.top<50||h.bottom>f.top||f.bottom>innerHeight+1||(y.bottom>f.top+1&&!a.offsetHeight))bad.push([d,i,h.top|0,h.bottom|0,f.top|0,y.bottom|0]);actions.next()}}return bad}""")
+        assert not bad, (size, bad[:6], len(bad))
+    page.evaluate("()=>{localStorage.clear();state=load();go('')}")
+    page.set_viewport_size(dict(width=390, height=800))
+
+    # On phones the top bar is one row; it leaves while reading down and comes back
+    page.evaluate("go('read-1')")
+    assert page.evaluate("document.querySelector('header').offsetHeight") <= 60
+    assert page.evaluate("document.querySelector('.story').getBoundingClientRect().top") <= 230
+    page.mouse.move(200, 400); page.mouse.wheel(0, 900); page.wait_for_function("document.querySelector('header').getBoundingClientRect().bottom<=0")
+    assert page.locator("nav >> text=Words").is_visible()
+    page.mouse.wheel(0, -200); page.wait_for_function("document.querySelector('header').getBoundingClientRect().top===0")
+
+    # Dark mode: follows the device, a choice wins and is remembered, and choosing the device setting clears it
+    check(page, "theme()==='light'")
+    page.emulate_media(color_scheme="dark"); page.wait_for_function("theme()==='dark'")
+    page.click("#theme"); page.reload(); check(page, "theme()==='light' && localStorage.getItem('machi-theme')==='light'")
+    page.click("#theme"); check(page, "theme()==='dark' && !localStorage.getItem('machi-theme')")
+
+    # Text is easy to read in both modes (WCAG AA)
+    CONTRAST = """()=>{const lum=c=>{const v=c.slice(0,3).map(x=>(x/=255)<=.03928?x/12.92:((x+.055)/1.055)**2.4);return .2126*v[0]+.7152*v[1]+.0722*v[2]},
+      num=s=>(s.match(/[\d.]+/g)||[]).map(Number),out=[];
+      for(const e of document.querySelectorAll('body *')){if(!e.offsetParent||e.closest('.sr,.skip,:disabled:not(.choices button),svg,img,noscript')||![...e.childNodes].some(n=>n.nodeType===3&&n.data.trim()))continue;
+        const s=getComputedStyle(e),fg=num(s.color);let p=e,bg;while(p){const c=getComputedStyle(p).backgroundColor,v=num(c);if(v.length===3||v[3]===1){bg=v;break}p=p.parentElement}
+        const a=lum(fg),b=lum(bg||[255,255,255]),k=(Math.max(a,b)+.05)/(Math.min(a,b)+.05),px=parseFloat(s.fontSize),big=px>=24||(px>=18.6&&s.fontWeight>=700);
+        if(k<(big?3:4.5))out.push([k.toFixed(2),e.className||e.tagName,e.textContent.slice(0,20)])}return out}"""
+    for mode in ("light", "dark"):
+        page.emulate_media(color_scheme=mode); page.wait_for_function("m=>theme()===m", arg=mode)
+        page.evaluate("()=>{state.done={0:true,1:true};state.steps={2:{read:true}};state.exams={0:{s:site.exam.sections.map(x=>x.n),tries:1,at:1}};state.miss=['0-1'];for(let i=0;i<9;i++)state.ok['0-'+i]=i%2;state.days={[dayKey()]:4};state.history=[h0=({s:[0,0],paper:0})]}")
+        for where in ("", "read-3", "words-1", "practice-1", "cards-1", "exams", "exam-1", "words", "mistakes"):
+            page.evaluate("w=>go(w)", where); low = page.evaluate(CONTRAST); assert not low, (mode, where, low[:5])
+        for v in (1, 2):
+            page.evaluate("v=>{state.runs={};actions.begin(4);actions.pick(v)}", v); low = page.evaluate(CONTRAST); assert not low, (mode, "answer", v, low[:5])
+        page.evaluate("()=>{actions.exam(1,{dataset:{n:'1'}});actions.pick(1);actions.flag();state.runs[14].until=Date.now()+2e5;clock()}"); low = page.evaluate(CONTRAST); assert not low, (mode, "exam", low[:5])
+        page.evaluate("go('check')"); low = page.evaluate(CONTRAST); assert not low, (mode, "check", low[:5])
+        page.evaluate("actions.submit()"); low = page.evaluate(CONTRAST); assert not low, (mode, "result", low[:5])
+    page.emulate_media(color_scheme="light")
+    page.evaluate("()=>{localStorage.clear();state=load();go('')}")
 
     page.evaluate("actions.exam(1,{dataset:{n:'1'}});go('words');state.runs[14].until=Date.now()-1;clock()")
     check(page, "location.hash==='#words' && !state.runs[14]")
@@ -249,8 +305,8 @@ with sync_playwright() as p:
     page.click("[data-act=next]")
     page.wait_for_function("state.runs[0].pos===1")
     page.go_back(); page.wait_for_selector("text=Continue at question 2")
-    page.goto(url + "#day-99"); page.wait_for_selector(".tickets")
-    page.goto(url + "#result"); page.wait_for_selector(".tickets")
+    page.goto(url + "#day-99"); page.wait_for_selector(".route")
+    page.goto(url + "#result"); page.wait_for_selector(".route")
 
     # Progress saved by the earlier versions
     if key == "yado1-v1":
@@ -288,11 +344,11 @@ with sync_playwright() as p:
     off.evaluate("navigator.serviceWorker.ready.then(()=>1)")
     c.set_offline(True)
     if url.startswith("file:"): server.shutdown(); server.server_close()
-    off.reload(); off.wait_for_selector(".tickets"); off.evaluate("go('read-3')"); off.wait_for_selector(".notes"); assert off.locator(".notes li").count() >= 7
+    off.reload(); off.wait_for_selector(".route"); off.evaluate("go('read-3')"); off.wait_for_selector(".notes"); assert off.locator(".notes li").count() >= 7
     c.close()
 
     broken = open_page(); broken.evaluate("localStorage.setItem(site.key,'broken')"); broken.reload()
-    broken.wait_for_selector(".tickets")
+    broken.wait_for_selector(".route")
 
     assert not errors, errors
     print("Passed:", key)

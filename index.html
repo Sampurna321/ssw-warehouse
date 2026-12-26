@@ -6,23 +6,29 @@
     <title>Sōko · 物流倉庫 1号 practice</title>
     <meta name="description" content="14 lessons and 11 mock exams for the warehouse logistics Specified Skilled Worker (i) test, in Japanese and English." />
     <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Dark or light before the first paint: the student's choice, or the setting of the device.
+      try { var t = localStorage.getItem("machi-theme"); } catch (e) {}
+      document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="manifest" href="manifest.json" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" crossorigin media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Figtree:wght@400;600;700;800&display=swap" />
-    <link rel="stylesheet" href="style.css?v=6" />
+    <link rel="stylesheet" href="style.css?v=7" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to the page</a>
     <header>
       <div class="wrap top">
-        <a class="all" href="https://sampurna321.github.io/">← All fields</a>
-        <a class="brand" href="#"><i>S</i><span>Sōko<small><span lang="ja">物流倉庫</span> Warehouse logistics</small></span></a>
+        <a class="all" href="https://sampurna321.github.io/" aria-label="All fields">←<span> All fields</span></a>
+        <a class="brand" href="#" aria-label="Sōko, study plan"><i>S</i><span>Sōko<small><span lang="ja">物流倉庫</span> Warehouse logistics</small></span></a>
         <nav aria-label="Pages"></nav>
         <div class="tools">
           <button type="button" data-set="ruby" lang="ja" aria-label="ふりがな, reading help" aria-pressed="true">ふりがな</button>
           <button type="button" data-set="en" aria-pressed="true">English</button>
+          <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
         </div>
       </div>
     </header>
@@ -38,8 +44,8 @@
         <a href="https://www.jarw.or.jp/wp/wp-content/uploads/2026/10/specified_skilled_worker_exam_prep_202607.pdf">Extra Japanese practice</a></details>
       </div>
     </footer>
-    <script src="data.js?v=6"></script>
-    <script src="site.js?v=6"></script>
-    <script src="app.js?v=6"></script>
+    <script src="data.js?v=7"></script>
+    <script src="site.js?v=7"></script>
+    <script src="app.js?v=7"></script>
   </body>
 </html>
